@@ -1,17 +1,36 @@
 {
-  "updatedAt": "2026-11-27T16:58:51.012Z",
-  "runs": 114,
-  "detected": 80,
+  "updatedAt": "2026-11-28T15:50:01.753Z",
+  "runs": 115,
+  "detected": 81,
   "decoysDismissed": 36,
   "contagionFound": {
     "found": 25,
     "applicable": 37
   },
-  "tradeTargetCorrect": 80,
+  "tradeTargetCorrect": 81,
   "gateCleared": 5,
-  "falsePositives": 45,
-  "medianDetectionMs": 2647,
+  "falsePositives": 46,
+  "medianDetectionMs": 2604,
   "recent": [
+    {
+      "event": "BLIND_RUN",
+      "runId": "20261128154936df74",
+      "commitment": "9506d18dea4f79a65b69320b253ee2df79d46bc2a13fd0cf00cee1440ed8c624",
+      "commitmentHolds": true,
+      "exploitDetected": true,
+      "detectionLatencyMs": -79325,
+      "decoyDismissed": false,
+      "contagionFound": null,
+      "tradeTargetCorrect": true,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "decidedBy": "none",
+      "proposed": null,
+      "falsePositives": 1,
+      "at": "2026-11-28T15:50:01.752Z",
+      "prevHash": "3d52ee1a7d3458d937e29391259011945499a87ade91f3fb6e019d5957468175",
+      "hash": "9c353246d174a9fdb2f6790bbb62e74646590c689e8db8d905c3d00998ec474b"
+    },
     {
       "event": "BLIND_RUN",
       "runId": "2026112716582861f8",
@@ -220,28 +239,63 @@
       "at": "2026-11-17T16:28:45.623Z",
       "prevHash": "25464e4eaf0aa79cabedbd0582deb53bdb4212ccef90cad7e626f0824f505bb1",
       "hash": "964183c53f32d0efd99ee65883f333438d2bf708ae7c0fe3c7b53efee0717c05"
-    },
+    }
+  ],
+  "incidents": [
     {
-      "event": "BLIND_RUN",
-      "runId": "202611161624215380",
-      "commitment": "f6c5b5dc37b8edb19d4cccba0f35e36380112ee7493d35600eead6d7088fdba2",
-      "commitmentHolds": true,
-      "exploitDetected": true,
-      "detectionLatencyMs": -60266,
-      "decoyDismissed": false,
-      "contagionFound": null,
-      "tradeTargetCorrect": true,
+      "id": "blind-20261128154936df74-c3e53f4d",
+      "runId": "20261128154936df74",
+      "detectedAt": "2026-11-28T15:49:53.944Z",
+      "latencyMs": -76056,
+      "victim": "0xc3e53f4d16ae77db1c982e75a937b9f60fe63690",
+      "authorised": true,
       "decision": "MONITOR",
       "gatePassed": false,
       "decidedBy": "none",
       "proposed": null,
-      "falsePositives": 1,
-      "at": "2026-11-16T16:24:50.076Z",
-      "prevHash": "8a4d54440c3ff106a919bbb392b25005cf5893cd8b97614c0e607ac0ce7a8613",
-      "hash": "25464e4eaf0aa79cabedbd0582deb53bdb4212ccef90cad7e626f0824f505bb1"
-    }
-  ],
-  "incidents": [
+      "refusals": [
+        "no model decision was available, so nothing trades"
+      ],
+      "aiDecision": null,
+      "confidence": 80,
+      "instrument": null,
+      "kind": null,
+      "side": null,
+      "sizing": null,
+      "lossUsd": 397476.6,
+      "target": "Juniper Yield",
+      "modeledDeltaPct": 0.994,
+      "marketDeltaPct": 0,
+      "integrators": 2,
+      "ai": null
+    },
+    {
+      "id": "blind-20261128154936df74-4a679253",
+      "runId": "20261128154936df74",
+      "detectedAt": "2026-11-28T15:49:49.675Z",
+      "latencyMs": -79325,
+      "victim": "0x4a679253410272dd5232b3ff7cf5dbb88f295319",
+      "authorised": false,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "decidedBy": "none",
+      "proposed": null,
+      "refusals": [
+        "no model decision was available, so nothing trades"
+      ],
+      "aiDecision": null,
+      "confidence": 100,
+      "instrument": null,
+      "kind": null,
+      "side": null,
+      "sizing": null,
+      "lossUsd": 419047,
+      "target": "Pollen Reserve",
+      "modeledDeltaPct": 0.476,
+      "marketDeltaPct": 0,
+      "integrators": 0,
+      "ai": null
+    },
     {
       "id": "blind-2026112716582861f8-9a676e78",
       "runId": "2026112716582861f8",
