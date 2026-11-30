@@ -1,9 +1,9 @@
 {
   "metrics": {
-    "updatedAt": "2026-11-30T01:31:45.429Z",
+    "updatedAt": "2026-11-30T03:23:23.664Z",
     "mode": "bitget-demo",
     "executorOk": true,
-    "incidentsEvaluated": 811,
+    "incidentsEvaluated": 812,
     "eligibleNow": 0,
     "open": 0,
     "closedTrades": 3,
@@ -35,14 +35,14 @@
     "openBySource": {},
     "bySource": {
       "captured": 6,
-      "discovered": 67,
+      "discovered": 68,
       "live": 573,
       "blind": 165
     }
   },
   "exchange": {
     "account": {
-      "equity": 9988.55967104,
+      "equity": 9988.34407104,
       "available": 9982.16657104,
       "marginCoin": "USDT"
     },
@@ -52,13 +52,13 @@
         "side": "SHORT",
         "size": 0.14,
         "entryPrice": 678.835,
-        "markPrice": 633.17,
-        "unrealizedPnlUsd": 6.3931,
+        "markPrice": 634.71,
+        "unrealizedPnlUsd": 6.1775,
         "marginMode": "crossed",
         "leverage": 2
       }
     ],
-    "at": "2026-11-30T01:31:45.429Z"
+    "at": "2026-11-30T03:23:23.664Z"
   },
   "open": [],
   "closed": [
@@ -148,6 +148,46 @@
     }
   ],
   "recentLog": [
+    {
+      "event": "TICK",
+      "mode": "bitget-demo",
+      "evaluated": 812,
+      "eligible": 0,
+      "open": 0,
+      "closedTrades": 3,
+      "realizedPnlUsd": -2.0631,
+      "at": "2026-11-30T03:23:23.664Z",
+      "prevHash": "da211613826c57f6c7f4da1933aecf48e546fe807689be76916bbb9ddf76d359",
+      "hash": "10866e68d93cfae9d4d81ce3eb72e8219769af2645da4ba1f6ca6f97f3942871"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "disc-pots-money-2026-11-29",
+      "source": "discovered",
+      "decision": "MONITOR",
+      "eligible": false,
+      "reasons": [
+        "decision is MONITOR",
+        "risk gate held"
+      ],
+      "at": "2026-11-30T03:23:23.664Z",
+      "prevHash": "685e83cca8256d02d6ecad59f00b2f879fdede98ea9cd246cb2a9f33b7b3ab32",
+      "hash": "da211613826c57f6c7f4da1933aecf48e546fe807689be76916bbb9ddf76d359"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "disc-ankr-bridge-2026-11-09",
+      "source": "discovered",
+      "decision": "NO_TRADE",
+      "eligible": false,
+      "reasons": [
+        "decision is NO_TRADE",
+        "risk gate held"
+      ],
+      "at": "2026-11-30T03:23:23.664Z",
+      "prevHash": "ca138a7d90fadf0dc72befde7f04644eb04bfa168d848c4e6fadd1240692c5fd",
+      "hash": "685e83cca8256d02d6ecad59f00b2f879fdede98ea9cd246cb2a9f33b7b3ab32"
+    },
     {
       "event": "TICK",
       "mode": "bitget-demo",
@@ -981,48 +1021,7 @@
       "at": "2026-11-26T17:18:47.621Z",
       "prevHash": "11df47f18d4a8083978d50dfcdd4a821dc2c8ebbd4882f4ac2e3b08d57f4e5c3",
       "hash": "809605f1bc69ed964a2661b4ad81f1871d1dd074650ba1fd35635f0cc7853937"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "blind-20261126171823ff7e-a51c1fc2",
-      "source": "blind",
-      "decision": "MONITOR",
-      "eligible": false,
-      "reasons": [
-        "decision is MONITOR",
-        "risk gate held",
-        "no computed position size",
-        "no Bitget instrument",
-        "no side"
-      ],
-      "at": "2026-11-26T17:18:47.621Z",
-      "prevHash": "a9a3ee366745cc8430a908892481223b93b02b552ab371cf065db82709cd7c16",
-      "hash": "11df47f18d4a8083978d50dfcdd4a821dc2c8ebbd4882f4ac2e3b08d57f4e5c3"
-    },
-    {
-      "event": "TICK",
-      "mode": "bitget-demo",
-      "evaluated": 779,
-      "eligible": 0,
-      "open": 0,
-      "closedTrades": 3,
-      "realizedPnlUsd": -2.0631,
-      "at": "2026-11-26T12:21:49.068Z",
-      "prevHash": "f84e982957a66a89a273ec900bd26e3f9e69a6de2693e43f335a720359fb282c",
-      "hash": "a9a3ee366745cc8430a908892481223b93b02b552ab371cf065db82709cd7c16"
-    },
-    {
-      "event": "TICK",
-      "mode": "bitget-demo",
-      "evaluated": 779,
-      "eligible": 0,
-      "open": 0,
-      "closedTrades": 3,
-      "realizedPnlUsd": -2.0631,
-      "at": "2026-11-26T09:47:22.897Z",
-      "prevHash": "1c97dc5bf11ff1465d74a804cc007fc612632c6c68bffee20d10e5f797fb1b47",
-      "hash": "f84e982957a66a89a273ec900bd26e3f9e69a6de2693e43f335a720359fb282c"
     }
   ],
-  "logEntries": 1593
+  "logEntries": 1596
 }

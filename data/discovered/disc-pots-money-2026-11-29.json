@@ -1,0 +1,591 @@
+{
+  "schema": "wake.discovered.v1",
+  "id": "disc-pots-money-2026-11-29",
+  "discoveredAt": "2026-11-30T03:23:20.359Z",
+  "source": {
+    "feed": "https://api.llama.fi/hacks",
+    "record": {
+      "date": 1795910400,
+      "name": "POTS Money",
+      "classification": "Key Compromise",
+      "technique": "Private Key Compromised",
+      "amount": 5724519,
+      "chain": [
+        "BSC"
+      ],
+      "bridgeHack": false,
+      "targetType": "DeFi Protocol",
+      "source": "",
+      "returnedFunds": null,
+      "defillamaId": null,
+      "language": "Solidity",
+      "description": "An attacker used POTS Money's privileged governance account to exploit its IBS stabilization system on BSC, minting approximately 101 billion IBS tokens and selling them into the IBS/USDT PancakeSwap pool. Two mint-and-sell transactions drained approximately $5.72M in USDT, leaving the pool almost entirely depleted. The governance account's signing authority may have been compromised, but whether the activity resulted from stolen credentials or malicious use of legitimate privileges remains unconfirmed"
+    },
+    "sha256": "af6c9f1f4cb966b19265108acb34643d04cbfac00e6c7a324d97b5d64e17af73"
+  },
+  "protocol": null,
+  "exposures": [
+    {
+      "symbol": "BNBUSDT",
+      "kind": "CONTAGION",
+      "relation": "native token of BSC",
+      "epistemic": "INFERRED"
+    }
+  ],
+  "instrument": "BNBUSDT",
+  "market": {
+    "source": "bitget-public-history-candles",
+    "granularity": "1H",
+    "symbol": "BNBUSDT",
+    "startTime": 1795824000000,
+    "endTime": 1796009000030,
+    "candles": [
+      {
+        "timestamp": 1795820400000,
+        "open": 552.4,
+        "high": 554.56,
+        "low": 552.2,
+        "close": 554.5,
+        "baseVolume": 129.09,
+        "quoteVolume": 71457.409
+      },
+      {
+        "timestamp": 1795824000000,
+        "open": 554.5,
+        "high": 555.6,
+        "low": 554.35,
+        "close": 554.49,
+        "baseVolume": 191.5,
+        "quoteVolume": 106290.9079
+      },
+      {
+        "timestamp": 1795827600000,
+        "open": 554.49,
+        "high": 556.92,
+        "low": 553.87,
+        "close": 555.88,
+        "baseVolume": 200.23,
+        "quoteVolume": 111196.8595
+      },
+      {
+        "timestamp": 1795831200000,
+        "open": 555.88,
+        "high": 556.63,
+        "low": 554.43,
+        "close": 554.64,
+        "baseVolume": 161.72,
+        "quoteVolume": 89864.4359
+      },
+      {
+        "timestamp": 1795834800000,
+        "open": 554.64,
+        "high": 555.33,
+        "low": 553.22,
+        "close": 555.01,
+        "baseVolume": 89.58,
+        "quoteVolume": 49661.7354
+      },
+      {
+        "timestamp": 1795838400000,
+        "open": 555.01,
+        "high": 555.74,
+        "low": 553.91,
+        "close": 554.36,
+        "baseVolume": 69.29,
+        "quoteVolume": 38453.0987
+      },
+      {
+        "timestamp": 1795842000000,
+        "open": 554.36,
+        "high": 554.36,
+        "low": 549.86,
+        "close": 551.07,
+        "baseVolume": 315.04,
+        "quoteVolume": 173849.2563
+      },
+      {
+        "timestamp": 1795845600000,
+        "open": 551.07,
+        "high": 553,
+        "low": 550.53,
+        "close": 551.99,
+        "baseVolume": 683.46,
+        "quoteVolume": 377507.6059
+      },
+      {
+        "timestamp": 1795849200000,
+        "open": 551.99,
+        "high": 553,
+        "low": 547.52,
+        "close": 551.87,
+        "baseVolume": 1226.95,
+        "quoteVolume": 675143.3308
+      },
+      {
+        "timestamp": 1795852800000,
+        "open": 551.87,
+        "high": 552.13,
+        "low": 549.33,
+        "close": 549.76,
+        "baseVolume": 334.23,
+        "quoteVolume": 184022.2275
+      },
+      {
+        "timestamp": 1795856400000,
+        "open": 549.76,
+        "high": 551.27,
+        "low": 549.52,
+        "close": 551.2,
+        "baseVolume": 229.64,
+        "quoteVolume": 126412.0488
+      },
+      {
+        "timestamp": 1795860000000,
+        "open": 551.2,
+        "high": 551.38,
+        "low": 547.65,
+        "close": 548.91,
+        "baseVolume": 335.03,
+        "quoteVolume": 184166.2926
+      },
+      {
+        "timestamp": 1795863600000,
+        "open": 548.91,
+        "high": 549.55,
+        "low": 547.93,
+        "close": 549.11,
+        "baseVolume": 260.78,
+        "quoteVolume": 143158.198
+      },
+      {
+        "timestamp": 1795867200000,
+        "open": 549.11,
+        "high": 550.84,
+        "low": 549.01,
+        "close": 550.31,
+        "baseVolume": 357.7,
+        "quoteVolume": 196736.0731
+      },
+      {
+        "timestamp": 1795870800000,
+        "open": 550.31,
+        "high": 551.37,
+        "low": 547.85,
+        "close": 549.22,
+        "baseVolume": 571.02,
+        "quoteVolume": 313863.1368
+      },
+      {
+        "timestamp": 1795874400000,
+        "open": 549.22,
+        "high": 552.37,
+        "low": 549.21,
+        "close": 551.86,
+        "baseVolume": 185.29,
+        "quoteVolume": 102073.6474
+      },
+      {
+        "timestamp": 1795878000000,
+        "open": 551.86,
+        "high": 552.98,
+        "low": 550.28,
+        "close": 552.14,
+        "baseVolume": 438.24,
+        "quoteVolume": 241840.3752
+      },
+      {
+        "timestamp": 1795881600000,
+        "open": 552.14,
+        "high": 552.48,
+        "low": 550.09,
+        "close": 552.39,
+        "baseVolume": 228.11,
+        "quoteVolume": 125722.3278
+      },
+      {
+        "timestamp": 1795885200000,
+        "open": 552.39,
+        "high": 553.89,
+        "low": 550.88,
+        "close": 551.39,
+        "baseVolume": 223.08,
+        "quoteVolume": 123242.709
+      },
+      {
+        "timestamp": 1795888800000,
+        "open": 551.39,
+        "high": 552.53,
+        "low": 550.9,
+        "close": 552.53,
+        "baseVolume": 50.16,
+        "quoteVolume": 27676.0877
+      },
+      {
+        "timestamp": 1795892400000,
+        "open": 552.53,
+        "high": 552.6,
+        "low": 550.14,
+        "close": 550.21,
+        "baseVolume": 135.45,
+        "quoteVolume": 74671.7888
+      },
+      {
+        "timestamp": 1795896000000,
+        "open": 550.21,
+        "high": 550.4,
+        "low": 549.35,
+        "close": 550.21,
+        "baseVolume": 49.67,
+        "quoteVolume": 27315.4912
+      },
+      {
+        "timestamp": 1795899600000,
+        "open": 550.21,
+        "high": 550.53,
+        "low": 549.14,
+        "close": 550.24,
+        "baseVolume": 497.08,
+        "quoteVolume": 273424.065
+      },
+      {
+        "timestamp": 1795903200000,
+        "open": 550.24,
+        "high": 552.24,
+        "low": 549.8,
+        "close": 551.75,
+        "baseVolume": 77.5,
+        "quoteVolume": 42690.0884
+      },
+      {
+        "timestamp": 1795906800000,
+        "open": 551.75,
+        "high": 552.47,
+        "low": 551.36,
+        "close": 551.82,
+        "baseVolume": 101.1,
+        "quoteVolume": 55790.1719
+      },
+      {
+        "timestamp": 1795910400000,
+        "open": 551.82,
+        "high": 551.92,
+        "low": 549.49,
+        "close": 550.74,
+        "baseVolume": 170.17,
+        "quoteVolume": 93654.6175
+      },
+      {
+        "timestamp": 1795914000000,
+        "open": 550.74,
+        "high": 551.5,
+        "low": 550.07,
+        "close": 551.43,
+        "baseVolume": 86.8,
+        "quoteVolume": 47806.6027
+      },
+      {
+        "timestamp": 1795917600000,
+        "open": 551.43,
+        "high": 552.92,
+        "low": 549.34,
+        "close": 550.54,
+        "baseVolume": 663.87,
+        "quoteVolume": 365848.2362
+      },
+      {
+        "timestamp": 1795921200000,
+        "open": 550.54,
+        "high": 551.58,
+        "low": 550.13,
+        "close": 550.47,
+        "baseVolume": 83.22,
+        "quoteVolume": 45830.159
+      },
+      {
+        "timestamp": 1795924800000,
+        "open": 550.47,
+        "high": 551.17,
+        "low": 549.93,
+        "close": 551.02,
+        "baseVolume": 62.51,
+        "quoteVolume": 34398.5662
+      },
+      {
+        "timestamp": 1795928400000,
+        "open": 551.02,
+        "high": 552.82,
+        "low": 550.7,
+        "close": 552.35,
+        "baseVolume": 201.86,
+        "quoteVolume": 111439.7959
+      },
+      {
+        "timestamp": 1795932000000,
+        "open": 552.35,
+        "high": 552.59,
+        "low": 551.38,
+        "close": 551.44,
+        "baseVolume": 89.85,
+        "quoteVolume": 49593.4432
+      },
+      {
+        "timestamp": 1795935600000,
+        "open": 551.44,
+        "high": 553.06,
+        "low": 550.56,
+        "close": 550.76,
+        "baseVolume": 135.55,
+        "quoteVolume": 74740.6486
+      },
+      {
+        "timestamp": 1795939200000,
+        "open": 550.76,
+        "high": 550.88,
+        "low": 543.65,
+        "close": 545.94,
+        "baseVolume": 1506.39,
+        "quoteVolume": 823979.3383
+      },
+      {
+        "timestamp": 1795942800000,
+        "open": 545.94,
+        "high": 546.9,
+        "low": 543.28,
+        "close": 543.5,
+        "baseVolume": 519.05,
+        "quoteVolume": 283050.2185
+      },
+      {
+        "timestamp": 1795946400000,
+        "open": 543.5,
+        "high": 543.67,
+        "low": 540.02,
+        "close": 542.27,
+        "baseVolume": 688.26,
+        "quoteVolume": 373038.9928
+      },
+      {
+        "timestamp": 1795950000000,
+        "open": 542.27,
+        "high": 547.72,
+        "low": 542.19,
+        "close": 547.14,
+        "baseVolume": 817.03,
+        "quoteVolume": 444984.8014
+      },
+      {
+        "timestamp": 1795953600000,
+        "open": 547.14,
+        "high": 547.63,
+        "low": 544.31,
+        "close": 547.15,
+        "baseVolume": 230.27,
+        "quoteVolume": 125753.8585
+      },
+      {
+        "timestamp": 1795957200000,
+        "open": 547.15,
+        "high": 555.92,
+        "low": 546.64,
+        "close": 553.65,
+        "baseVolume": 1662.57,
+        "quoteVolume": 918549.3484
+      },
+      {
+        "timestamp": 1795960800000,
+        "open": 553.65,
+        "high": 554.88,
+        "low": 551.44,
+        "close": 552.8,
+        "baseVolume": 558.49,
+        "quoteVolume": 309132.0801
+      },
+      {
+        "timestamp": 1795964400000,
+        "open": 552.8,
+        "high": 552.8,
+        "low": 551.33,
+        "close": 552.23,
+        "baseVolume": 339.52,
+        "quoteVolume": 187401.5535
+      },
+      {
+        "timestamp": 1795968000000,
+        "open": 552.23,
+        "high": 553.94,
+        "low": 550.8,
+        "close": 553.93,
+        "baseVolume": 235.68,
+        "quoteVolume": 130207.7208
+      },
+      {
+        "timestamp": 1795971600000,
+        "open": 553.93,
+        "high": 555.13,
+        "low": 551.4,
+        "close": 553.87,
+        "baseVolume": 262.47,
+        "quoteVolume": 145206.4698
+      },
+      {
+        "timestamp": 1795975200000,
+        "open": 553.87,
+        "high": 562.21,
+        "low": 553.56,
+        "close": 559.63,
+        "baseVolume": 1071.25,
+        "quoteVolume": 598754.3884
+      },
+      {
+        "timestamp": 1795978800000,
+        "open": 559.63,
+        "high": 560.26,
+        "low": 557.35,
+        "close": 557.92,
+        "baseVolume": 562.09,
+        "quoteVolume": 313820.1165
+      },
+      {
+        "timestamp": 1795982400000,
+        "open": 557.92,
+        "high": 558.98,
+        "low": 555.96,
+        "close": 556.99,
+        "baseVolume": 213.37,
+        "quoteVolume": 118848.0192
+      },
+      {
+        "timestamp": 1795986000000,
+        "open": 556.99,
+        "high": 556.99,
+        "low": 548.33,
+        "close": 550.04,
+        "baseVolume": 1544.42,
+        "quoteVolume": 854041.4713
+      },
+      {
+        "timestamp": 1795989600000,
+        "open": 550.04,
+        "high": 550.94,
+        "low": 547.19,
+        "close": 549.42,
+        "baseVolume": 356.06,
+        "quoteVolume": 195566.1753
+      },
+      {
+        "timestamp": 1795993200000,
+        "open": 549.42,
+        "high": 555.06,
+        "low": 545.26,
+        "close": 554.77,
+        "baseVolume": 634.38,
+        "quoteVolume": 349241.4183
+      },
+      {
+        "timestamp": 1795996800000,
+        "open": 554.77,
+        "high": 556.75,
+        "low": 553.67,
+        "close": 555.77,
+        "baseVolume": 418.08,
+        "quoteVolume": 231991.9897
+      },
+      {
+        "timestamp": 1796000400000,
+        "open": 555.77,
+        "high": 558.08,
+        "low": 551.23,
+        "close": 553.79,
+        "baseVolume": 687.55,
+        "quoteVolume": 380593.9723
+      },
+      {
+        "timestamp": 1796004000000,
+        "open": 553.79,
+        "high": 559.19,
+        "low": 552.99,
+        "close": 557.87,
+        "baseVolume": 1004.63,
+        "quoteVolume": 558701.0849
+      }
+    ],
+    "observed": {
+      "hours": 52,
+      "quoteVolumeUsd": 12102404.46,
+      "exploitDayMovePct": 0.716,
+      "hourlySigma": 0.004359,
+      "windowSigma": 0.021357
+    }
+  },
+  "marketError": null,
+  "timeline": [
+    {
+      "observedAt": "2026-11-30T03:23:20.358Z",
+      "mid": 558.925,
+      "spreadBps": 0.179,
+      "bidDepthUsd1pct": 299132,
+      "askDepthUsd1pct": 313590,
+      "fundingRate": 0.000079,
+      "fundingIntervalHours": 8,
+      "openInterestContracts": 83993.27000000008
+    }
+  ],
+  "sizing": {
+    "computable": true,
+    "notionalUsd": 11054.09176553967,
+    "maxLossUsd": 499.99999999999994,
+    "stopPct": 0.042714,
+    "costPct": 0.0025181195268808724,
+    "spreadPct": 0.0013181195268808727,
+    "bindingConstraint": "risk budget",
+    "inputs": [
+      {
+        "label": "Window volatility",
+        "value": 0.021357,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Window traded value (USD)",
+        "value": 12102404.46,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Spread (Corwin-Schultz on 1m candles)",
+        "value": 0.0013181195268808727,
+        "provenance": "ESTIMATED"
+      },
+      {
+        "label": "Equity",
+        "value": 100000,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Risk fraction",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Stop, in window sigmas",
+        "value": 2,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Participation cap",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Taker fee",
+        "value": 0.0006,
+        "provenance": "OBSERVED"
+      }
+    ]
+  },
+  "receipt": null,
+  "decision": "MONITOR",
+  "reason": "Discovered from the exploit feed. No on-chain receipt is captured yet, so causal confidence is unknown and the policy holds the incident at MONITOR.",
+  "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
+  "ai": null,
+  "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
+  "integrity": "596b6130deb620ace9a26094f7bb987fd32002bca9c2f85dd3bba08237c3668d"
+}
