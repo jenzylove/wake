@@ -1,31 +1,43 @@
 {
-  "updatedAt": "2026-11-30T12:00:06.827Z",
+  "updatedAt": "2026-12-01T02:51:11.395Z",
   "minUsd": 250000,
   "chains": {
     "1": {
+      "lastError": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON",
       "name": "ethereum",
-      "from": 26527041,
-      "to": 26527941,
+      "from": 26531476,
+      "to": 26532376,
       "blocks": 901,
-      "skipped": 2234,
-      "largeTransfers": 2175,
-      "recurringSenders": 265,
-      "rejectedCandidates": 14,
+      "skipped": 3535,
+      "largeTransfers": 1498,
+      "recurringSenders": 207,
+      "rejectedCandidates": 12,
       "drains": 0,
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x7ce8a2a9306a8464876f96f4921c0ec8ebdd5bb20499911b18fecad13b5f4d14",
+          "block": 26531607,
+          "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+        },
+        {
+          "tx": "0x72280c6ae0739a7c3f07837b6cbbc1157629498b498d3924cdb53874c5371330",
+          "block": 26532056,
+          "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+        }
+      ]
     },
     "8453": {
       "name": "base",
-      "from": 64242360,
-      "to": 64247760,
+      "from": 64509599,
+      "to": 64514999,
       "blocks": 5401,
-      "skipped": 183096,
-      "largeTransfers": 653,
-      "recurringSenders": 25,
-      "rejectedCandidates": 6,
+      "skipped": 261839,
+      "largeTransfers": 450,
+      "recurringSenders": 23,
+      "rejectedCandidates": 5,
       "drains": 1,
       "logCoverageComplete": true,
       "evidenceComplete": true,
@@ -35,12 +47,12 @@
     "42161": {
       "lastError": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
       "name": "arbitrum",
-      "from": 528793865,
-      "to": 528837065,
+      "from": 528982072,
+      "to": 529025272,
       "blocks": 43201,
-      "skipped": 84324,
-      "largeTransfers": 97,
-      "recurringSenders": 11,
+      "skipped": 145007,
+      "largeTransfers": 88,
+      "recurringSenders": 13,
       "rejectedCandidates": 13,
       "drains": 0,
       "logCoverageComplete": true,
@@ -48,8 +60,8 @@
       "failedRanges": [],
       "confirmationErrors": [
         {
-          "tx": "0xc5317bc8c4a96fd5fb83ad77845021fad60fd5189baf55879fa4db698f8bca5b",
-          "block": 528827996,
+          "tx": "0x342537150544aa342f867d371c821b6810455a57fef2a48f3ecc3c2311576287",
+          "block": 529003171,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         }
       ]
@@ -57,37 +69,92 @@
   },
   "scanned": {
     "1": {
-      "lastBlock": 26527941,
-      "scannedAt": "2026-11-30T11:58:47.452Z",
+      "lastBlock": 26532376,
+      "scannedAt": "2026-12-01T02:49:35.303Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x7ce8a2a9306a8464876f96f4921c0ec8ebdd5bb20499911b18fecad13b5f4d14",
+          "block": 26531607,
+          "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+        },
+        {
+          "tx": "0x72280c6ae0739a7c3f07837b6cbbc1157629498b498d3924cdb53874c5371330",
+          "block": 26532056,
+          "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+        }
+      ]
     },
     "8453": {
-      "lastBlock": 64247760,
-      "scannedAt": "2026-11-30T11:59:01.613Z",
+      "lastBlock": 64514999,
+      "scannedAt": "2026-12-01T02:49:52.838Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 528837065,
-      "scannedAt": "2026-11-30T12:00:01.952Z",
+      "lastBlock": 529025272,
+      "scannedAt": "2026-12-01T02:51:05.699Z",
       "logCoverageComplete": true,
       "evidenceComplete": false,
       "failedRanges": [],
       "confirmationErrors": [
         {
-          "tx": "0xc5317bc8c4a96fd5fb83ad77845021fad60fd5189baf55879fa4db698f8bca5b",
-          "block": 528827996,
+          "tx": "0x342537150544aa342f867d371c821b6810455a57fef2a48f3ecc3c2311576287",
+          "block": 529003171,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         }
       ]
     }
   },
   "incidents": [
+    {
+      "id": "live-8453-d5aca9aec6",
+      "eventClass": "DRAIN",
+      "detectedAt": "2026-12-01T02:49:52.836Z",
+      "chain": "base",
+      "tx": "0xd5aca9aec61fe7088277fee262b750c2928c9b942f2bed19e768051bcedc8b6c",
+      "contract": "0x604d9cb8f7cbd05b9d56206112ca9ea13304f1ea",
+      "asset": "WETH",
+      "approxUsd": 386000,
+      "removedShare": 0.99,
+      "protocol": null,
+      "instrument": null,
+      "exchange": null,
+      "depositor": null,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "no listed instrument to trade, so there is nothing to decide"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": null,
+      "marketDeltaPct": 0,
+      "minEdgePct": null,
+      "exposureMeasured": true,
+      "sizing": null,
+      "falsification": [
+        {
+          "key": "loss-path",
+          "question": "Is the loss path measured from chain state?",
+          "status": "REJECTED",
+          "blocksTrade": false
+        },
+        {
+          "key": "market",
+          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
+          "status": "UNRESOLVED",
+          "blocksTrade": true
+        }
+      ],
+      "ai": null
+    },
     {
       "id": "live-8453-0096d68d5a",
       "eventClass": "DRAIN",
@@ -2908,58 +2975,14 @@
         }
       ],
       "ai": null
-    },
-    {
-      "id": "live-8453-ed2fb63fd0",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-19T13:40:37.965Z",
-      "chain": "base",
-      "tx": "0xed2fb63fd018e0a9ce8965617cc60ebdc20c0fc9b5343c19bf316608864a966b",
-      "contract": "0x5df85b5f33b30ee574aa931a25b07b08ab339a52",
-      "asset": "USDC",
-      "approxUsd": 280424,
-      "removedShare": 1,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
     }
   ],
   "supply": {
-    "at": "2026-11-30T12:00:06.811Z",
-    "from": 26527050,
-    "to": 26527950,
+    "at": "2026-12-01T02:51:11.383Z",
+    "from": 26531490,
+    "to": 26532390,
     "blocks": 901,
-    "transfers": 61,
+    "transfers": 104,
     "hubs": 8,
     "inferredHubs": 0,
     "deposits": 0,

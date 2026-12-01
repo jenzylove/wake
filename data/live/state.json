@@ -1,64 +1,87 @@
 {
   "chains": {
     "1": {
-      "lastBlock": 26527941,
-      "scannedAt": "2026-11-30T11:58:47.452Z",
+      "lastBlock": 26532376,
+      "scannedAt": "2026-12-01T02:49:35.303Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x7ce8a2a9306a8464876f96f4921c0ec8ebdd5bb20499911b18fecad13b5f4d14",
+          "block": 26531607,
+          "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+        },
+        {
+          "tx": "0x72280c6ae0739a7c3f07837b6cbbc1157629498b498d3924cdb53874c5371330",
+          "block": 26532056,
+          "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+        }
+      ]
     },
     "8453": {
-      "lastBlock": 64247760,
-      "scannedAt": "2026-11-30T11:59:01.613Z",
+      "lastBlock": 64514999,
+      "scannedAt": "2026-12-01T02:49:52.838Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 528837065,
-      "scannedAt": "2026-11-30T12:00:01.952Z",
+      "lastBlock": 529025272,
+      "scannedAt": "2026-12-01T02:51:05.699Z",
       "logCoverageComplete": true,
       "evidenceComplete": false,
       "failedRanges": [],
       "confirmationErrors": [
         {
-          "tx": "0xc5317bc8c4a96fd5fb83ad77845021fad60fd5189baf55879fa4db698f8bca5b",
-          "block": 528827996,
+          "tx": "0x342537150544aa342f867d371c821b6810455a57fef2a48f3ecc3c2311576287",
+          "block": 529003171,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         }
       ]
     }
   },
   "lastRun": {
-    "at": "2026-11-30T11:58:21.317Z",
-    "ethUsd": 1655.71,
+    "at": "2026-12-01T02:48:19.967Z",
+    "ethUsd": 1690.36,
     "chains": {
       "1": {
+        "lastError": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON",
         "name": "ethereum",
-        "from": 26527041,
-        "to": 26527941,
+        "from": 26531476,
+        "to": 26532376,
         "blocks": 901,
-        "skipped": 2234,
-        "largeTransfers": 2175,
-        "recurringSenders": 265,
-        "rejectedCandidates": 14,
+        "skipped": 3535,
+        "largeTransfers": 1498,
+        "recurringSenders": 207,
+        "rejectedCandidates": 12,
         "drains": 0,
         "logCoverageComplete": true,
-        "evidenceComplete": true,
+        "evidenceComplete": false,
         "failedRanges": [],
-        "confirmationErrors": []
+        "confirmationErrors": [
+          {
+            "tx": "0x7ce8a2a9306a8464876f96f4921c0ec8ebdd5bb20499911b18fecad13b5f4d14",
+            "block": 26531607,
+            "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+          },
+          {
+            "tx": "0x72280c6ae0739a7c3f07837b6cbbc1157629498b498d3924cdb53874c5371330",
+            "block": 26532056,
+            "error": "eth_call: Unexpected token 'o', \"forbidden\" is not valid JSON"
+          }
+        ]
       },
       "8453": {
         "name": "base",
-        "from": 64242360,
-        "to": 64247760,
+        "from": 64509599,
+        "to": 64514999,
         "blocks": 5401,
-        "skipped": 183096,
-        "largeTransfers": 653,
-        "recurringSenders": 25,
-        "rejectedCandidates": 6,
+        "skipped": 261839,
+        "largeTransfers": 450,
+        "recurringSenders": 23,
+        "rejectedCandidates": 5,
         "drains": 1,
         "logCoverageComplete": true,
         "evidenceComplete": true,
@@ -68,12 +91,12 @@
       "42161": {
         "lastError": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
         "name": "arbitrum",
-        "from": 528793865,
-        "to": 528837065,
+        "from": 528982072,
+        "to": 529025272,
         "blocks": 43201,
-        "skipped": 84324,
-        "largeTransfers": 97,
-        "recurringSenders": 11,
+        "skipped": 145007,
+        "largeTransfers": 88,
+        "recurringSenders": 13,
         "rejectedCandidates": 13,
         "drains": 0,
         "logCoverageComplete": true,
@@ -81,8 +104,8 @@
         "failedRanges": [],
         "confirmationErrors": [
           {
-            "tx": "0xc5317bc8c4a96fd5fb83ad77845021fad60fd5189baf55879fa4db698f8bca5b",
-            "block": 528827996,
+            "tx": "0x342537150544aa342f867d371c821b6810455a57fef2a48f3ecc3c2311576287",
+            "block": 529003171,
             "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
           }
         ]
@@ -90,9 +113,9 @@
     },
     "opened": [
       {
-        "id": "live-8453-0096d68d5a",
+        "id": "live-8453-d5aca9aec6",
         "decision": "MONITOR",
-        "usd": 340781,
+        "usd": 386000,
         "protocol": null
       }
     ]
