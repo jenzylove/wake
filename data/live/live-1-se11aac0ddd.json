@@ -1,0 +1,121 @@
+{
+  "schema": "wake.live.incident.v1",
+  "eventClass": "SUPPLY_TO_EXCHANGE",
+  "id": "live-1-se11aac0ddd",
+  "provenance": "REAL_CAPTURE",
+  "numbersProvenance": "COMPUTED",
+  "detectedAt": "2026-12-01T21:44:48.460Z",
+  "chain": {
+    "id": "1",
+    "name": "ethereum"
+  },
+  "detection": {
+    "tx": "0xe11aac0ddd672853e572814f6338347086753fe2ed393a3fe125870695b70edd",
+    "txs": [
+      "0xe11aac0ddd672853e572814f6338347086753fe2ed393a3fe125870695b70edd"
+    ],
+    "fundingTx": "0x699ab517f67f048a052f196c6540198a2593c88d1d65ce6b5964e993cd3e7110",
+    "block": 26537631,
+    "contract": "0xbf261f1615d1188ea8bfe1d9b804ae5b0c4acbc7",
+    "recipient": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "exchange": "Coinbase",
+    "hubSource": "public label",
+    "asset": "UNI",
+    "amount": 118026,
+    "approxUsd": 577501,
+    "balanceRemovedShare": 0.0584
+  },
+  "depositor": {
+    "address": "0xbf261f1615d1188ea8bfe1d9b804ae5b0c4acbc7",
+    "isContract": false,
+    "transactionCount": 3,
+    "balanceBefore": 2022471.7102144165,
+    "shareOfBalanceSent": 0.0584,
+    "shareOfSupply": 0.000118,
+    "viaDepositAddress": "0x5dea912a75e178ad3a8fb8c91b5f9cda59c80719"
+  },
+  "instrument": "UNIUSDT",
+  "market": {
+    "movePct": -0.911,
+    "roundTripCostPct": 0.1404,
+    "book": {
+      "bid": 4.893,
+      "ask": 4.894
+    },
+    "dailySigma": 0.042041,
+    "dailyVolumeUsd": 318232484,
+    "bitgetVolume24hUsd": 7786022
+  },
+  "sizing": {
+    "computable": true,
+    "notionalUsd": 5625.064127062562,
+    "maxLossUsd": 500,
+    "stopPct": 0.08408281538538472,
+    "costPct": 0.004805060149129877,
+    "spreadPct": 0.003605060149129877,
+    "bindingConstraint": "risk budget",
+    "inputs": [
+      {
+        "label": "Window volatility",
+        "value": 0.04204140769269236,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Window traded value (USD)",
+        "value": 7786022.309,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Spread (Corwin-Schultz on 1m candles)",
+        "value": 0.003605060149129877,
+        "provenance": "ESTIMATED"
+      },
+      {
+        "label": "Equity",
+        "value": 100000,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Risk fraction",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Stop, in window sigmas",
+        "value": 2,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Participation cap",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Taker fee",
+        "value": 0.0006,
+        "provenance": "OBSERVED"
+      }
+    ]
+  },
+  "modeledDeltaPct": 0.179,
+  "marketDeltaPct": 0.911,
+  "minEdgePct": 0.421,
+  "decision": "NO_TRADE",
+  "aiDecision": null,
+  "aiDecisionError": null,
+  "refusals": [
+    "edge -0.73% is below the 0.421% bar"
+  ],
+  "proposed": null,
+  "agent": {
+    "decision": "NO_TRADE",
+    "gatePassed": false,
+    "decidedBy": "code (Claude not consulted: no trade was possible)",
+    "refusals": [
+      "edge -0.73% is below the 0.421% bar"
+    ],
+    "instrument": "UNIUSDT",
+    "side": "SHORT"
+  },
+  "integrity": "746074c82100e34cc51d4d29a9a1162b2ed4faf243ec3d413e68a3a1863fdd65"
+}
