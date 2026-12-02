@@ -1,74 +1,82 @@
 {
   "chains": {
     "1": {
-      "lastBlock": 26538021,
-      "scannedAt": "2026-12-01T21:42:36.157Z",
+      "lastBlock": 26543987,
+      "scannedAt": "2026-12-02T17:42:02.712Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x0e58dcd6a6631743936ec589c4887c5c287ed2fa10af7c9eb36091001d843d59",
+          "block": 26543536,
+          "error": "eth_call: historical state 4c3e05b6a7780f0fbc4a1ccdc9e8906c3765a6b9a3808f55062fb4b8c0398dad is not available"
+        }
+      ]
     },
     "8453": {
-      "lastBlock": 64854903,
-      "scannedAt": "2026-12-01T21:43:00.100Z",
+      "lastBlock": 65214736,
+      "scannedAt": "2026-12-02T17:42:15.250Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 529269406,
-      "scannedAt": "2026-12-01T21:44:41.444Z",
+      "lastBlock": 529521750,
+      "scannedAt": "2026-12-02T17:43:37.530Z",
       "logCoverageComplete": true,
       "evidenceComplete": false,
       "failedRanges": [],
       "confirmationErrors": [
         {
-          "tx": "0x1ff3e3b17368cddd5af9d95330e7fba9079d4905883e8ad34e138214cac57030",
-          "block": 529229116,
+          "tx": "0x5d73f0913ec7ea0dd8aec065955cba59370684f24e13d2466c2ab30e3971ae13",
+          "block": 529487190,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         },
         {
-          "tx": "0x142eae9be8ced1ec3d635ec7c0c6a4f63663ebc35c12fe6fc8b66edf1ff06ae7",
-          "block": 529248903,
-          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
-        },
-        {
-          "tx": "0xf5c1c2d9751960540d2ca241a6234c789aad58283ed1ad809c14264c277d4a1c",
-          "block": 529266387,
+          "tx": "0x0eda16ddc16893f9991bb2dfa4383909c4fdce7a8383ee9b9e67aecadea1e242",
+          "block": 529506337,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         }
       ]
     }
   },
   "lastRun": {
-    "at": "2026-12-01T21:42:12.632Z",
-    "ethUsd": 1677.72,
+    "at": "2026-12-02T17:40:21.830Z",
+    "ethUsd": 1668.95,
     "chains": {
       "1": {
+        "lastError": "eth_call: historical state 4c3e05b6a7780f0fbc4a1ccdc9e8906c3765a6b9a3808f55062fb4b8c0398dad is not available",
         "name": "ethereum",
-        "from": 26537121,
-        "to": 26538021,
+        "from": 26543087,
+        "to": 26543987,
         "blocks": 901,
-        "skipped": 4745,
-        "largeTransfers": 2050,
-        "recurringSenders": 261,
-        "rejectedCandidates": 14,
+        "skipped": 5066,
+        "largeTransfers": 2655,
+        "recurringSenders": 362,
+        "rejectedCandidates": 13,
         "drains": 0,
         "logCoverageComplete": true,
-        "evidenceComplete": true,
+        "evidenceComplete": false,
         "failedRanges": [],
-        "confirmationErrors": []
+        "confirmationErrors": [
+          {
+            "tx": "0x0e58dcd6a6631743936ec589c4887c5c287ed2fa10af7c9eb36091001d843d59",
+            "block": 26543536,
+            "error": "eth_call: historical state 4c3e05b6a7780f0fbc4a1ccdc9e8906c3765a6b9a3808f55062fb4b8c0398dad is not available"
+          }
+        ]
       },
       "8453": {
         "name": "base",
-        "from": 64849503,
-        "to": 64854903,
+        "from": 65209336,
+        "to": 65214736,
         "blocks": 5401,
-        "skipped": 334504,
-        "largeTransfers": 589,
-        "recurringSenders": 25,
-        "rejectedCandidates": 12,
+        "skipped": 354433,
+        "largeTransfers": 674,
+        "recurringSenders": 27,
+        "rejectedCandidates": 9,
         "drains": 2,
         "logCoverageComplete": true,
         "evidenceComplete": true,
@@ -78,31 +86,26 @@
       "42161": {
         "lastError": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
         "name": "arbitrum",
-        "from": 529226206,
-        "to": 529269406,
+        "from": 529478550,
+        "to": 529521750,
         "blocks": 43201,
-        "skipped": 200934,
-        "largeTransfers": 84,
-        "recurringSenders": 12,
-        "rejectedCandidates": 11,
+        "skipped": 209144,
+        "largeTransfers": 112,
+        "recurringSenders": 11,
+        "rejectedCandidates": 12,
         "drains": 0,
         "logCoverageComplete": true,
         "evidenceComplete": false,
         "failedRanges": [],
         "confirmationErrors": [
           {
-            "tx": "0x1ff3e3b17368cddd5af9d95330e7fba9079d4905883e8ad34e138214cac57030",
-            "block": 529229116,
+            "tx": "0x5d73f0913ec7ea0dd8aec065955cba59370684f24e13d2466c2ab30e3971ae13",
+            "block": 529487190,
             "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
           },
           {
-            "tx": "0x142eae9be8ced1ec3d635ec7c0c6a4f63663ebc35c12fe6fc8b66edf1ff06ae7",
-            "block": 529248903,
-            "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
-          },
-          {
-            "tx": "0xf5c1c2d9751960540d2ca241a6234c789aad58283ed1ad809c14264c277d4a1c",
-            "block": 529266387,
+            "tx": "0x0eda16ddc16893f9991bb2dfa4383909c4fdce7a8383ee9b9e67aecadea1e242",
+            "block": 529506337,
             "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
           }
         ]
@@ -110,15 +113,15 @@
     },
     "opened": [
       {
-        "id": "live-8453-53a41ce7a9",
+        "id": "live-8453-a396712487",
         "decision": "MONITOR",
-        "usd": 1000002,
+        "usd": 2000000,
         "protocol": null
       },
       {
-        "id": "live-8453-eb239eb90f",
+        "id": "live-8453-ac236ea9bb",
         "decision": "MONITOR",
-        "usd": 531480,
+        "usd": 603181,
         "protocol": null
       }
     ]
