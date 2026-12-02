@@ -708,6 +708,16 @@
       "fundingRate": 0.000062,
       "fundingIntervalHours": 8,
       "openInterestContracts": 734140.9700000007
+    },
+    {
+      "observedAt": "2026-12-02T04:22:33.946Z",
+      "mid": 1674.355,
+      "spreadBps": 0.06,
+      "bidDepthUsd1pct": 1118365,
+      "askDepthUsd1pct": 1298513,
+      "fundingRate": 0.000001,
+      "fundingIntervalHours": 8,
+      "openInterestContracts": 723993.4400000015
     }
   ],
   "sizing": {
@@ -767,5 +777,70 @@
   "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
   "ai": null,
   "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
-  "integrity": "4d8bdb3eda7e2c7540a7638637f30bedeea06453bdc9454b466e21a9a10cd4a9"
+  "integrity": "e6516a0fe83d7fe9fb3a305a7d2028b7aa0f04169738f3086eaeec4fce38dcd8",
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "key": "confidence",
+        "label": "Causal confidence",
+        "passed": false,
+        "value": "n/a",
+        "threshold": "≥ 75%"
+      },
+      {
+        "key": "residual",
+        "label": "Residual edge",
+        "passed": false,
+        "value": "n/a",
+        "threshold": "≥ 1.2%"
+      },
+      {
+        "key": "loss-bound",
+        "label": "Maximum loss bound",
+        "passed": true,
+        "value": "$500",
+        "threshold": "defined"
+      },
+      {
+        "key": "evidence",
+        "label": "Evidence packet",
+        "passed": false,
+        "value": "1 sources",
+        "threshold": "≥ 3 sources"
+      },
+      {
+        "key": "causal",
+        "label": "Causal challenge",
+        "passed": false,
+        "value": "3 blocking checks",
+        "threshold": "0 blocking checks"
+      }
+    ]
+  },
+  "assessment": {
+    "modeledDeltaPct": null,
+    "marketDeltaPct": 3.784,
+    "confidence": null,
+    "falsification": [
+      {
+        "key": "receipt",
+        "question": "Is there an on-chain receipt proving the loss path?",
+        "status": "UNRESOLVED",
+        "blocksTrade": true
+      },
+      {
+        "key": "loss-path",
+        "question": "Is the downstream exposure quantified from chain state?",
+        "status": "UNRESOLVED",
+        "blocksTrade": true
+      },
+      {
+        "key": "market-cap",
+        "question": "Is there a market capitalisation to measure the loss against?",
+        "status": "UNRESOLVED",
+        "blocksTrade": true
+      }
+    ]
+  }
 }
