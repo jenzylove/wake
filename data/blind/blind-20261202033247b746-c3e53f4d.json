@@ -1,0 +1,310 @@
+{
+  "schema": "wake.blind.incident.v1",
+  "id": "blind-20261202033247b746-c3e53f4d",
+  "runId": "20261202033247b746",
+  "provenance": "BLIND_TEST",
+  "chain": {
+    "id": 31337,
+    "rpc": "local anvil",
+    "block": 88,
+    "blockTimestamp": 1796182456
+  },
+  "detection": {
+    "tx": "0xde99e9a4a5f0e875b588b1abbd5714d588454a642ffbc87973ba15c6cfc5f9be",
+    "txs": [
+      "0xde99e9a4a5f0e875b588b1abbd5714d588454a642ffbc87973ba15c6cfc5f9be"
+    ],
+    "firstDetectedAt": "2026-12-02T03:33:11.770Z",
+    "victim": "0xc3e53f4d16ae77db1c982e75a937b9f60fe63690",
+    "token": "0xe6e340d132b5f46d1e472debcd681b2abc16e57e",
+    "before": 986973,
+    "after": 0,
+    "detectedAt": "2026-12-02T03:33:11.770Z",
+    "latencyMs": -64230
+  },
+  "investigation": {
+    "from": "0x582da3ab49af30db9ae45b70b3349790c0d7eba2",
+    "to": "0xc3e53f4d16ae77db1c982e75a937b9f60fe63690",
+    "selector": "0xa441d067",
+    "authorised": false,
+    "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "calls": [
+      {
+        "depth": 0,
+        "to": "0xc3e53f4d16ae77db1c982e75a937b9f60fe63690",
+        "selector": "0xa441d067",
+        "type": "CALL"
+      },
+      {
+        "depth": 1,
+        "to": "0xe6e340d132b5f46d1e472debcd681b2abc16e57e",
+        "selector": "0x70a08231",
+        "type": "STATICCALL"
+      },
+      {
+        "depth": 1,
+        "to": "0xe6e340d132b5f46d1e472debcd681b2abc16e57e",
+        "selector": "0xa9059cbb",
+        "type": "CALL"
+      }
+    ],
+    "sharePriceBefore": 1,
+    "sharePriceAfter": 0,
+    "receiptSupplyBefore": 986973,
+    "integrators": [
+      {
+        "address": "0x95401dc811bb5740090279ba06cfa8fcf6113778",
+        "heldSharesBefore": 444419.33,
+        "heldSharesAfter": 444419.33,
+        "collateralValueBeforeUsd": 444419.33,
+        "collateralValueAfterUsd": 0,
+        "lentUsd": 279315.4659,
+        "badDebtUsd": 279315.4659
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "kind": "DIRECT",
+      "address": "0xc3e53f4d16ae77db1c982e75a937b9f60fe63690",
+      "lossUsd": 986973,
+      "name": "Kestrel Vault",
+      "instrument": "NEARUSDT",
+      "marketCapUsd": 3000000,
+      "modeledDeltaPct": 8.225,
+      "markAtDetection": 3.0832,
+      "markAtDecision": 3.0832,
+      "marketDeltaPct": 0,
+      "sizing": {
+        "computable": true,
+        "notionalUsd": 4122.876156074466,
+        "maxLossUsd": 499.99999999999994,
+        "stopPct": 0.1162585812037039,
+        "costPct": 0.005015980794313369,
+        "spreadPct": 0.003815980794313369,
+        "bindingConstraint": "risk budget",
+        "inputs": [
+          {
+            "label": "Window volatility",
+            "value": 0.05812929060185195,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Window traded value (USD)",
+            "value": 95964358.01090002,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Spread (Corwin-Schultz on 1m candles)",
+            "value": 0.003815980794313369,
+            "provenance": "ESTIMATED"
+          },
+          {
+            "label": "Equity",
+            "value": 100000,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Risk fraction",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Stop, in window sigmas",
+            "value": 2,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Participation cap",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Taker fee",
+            "value": 0.0006,
+            "provenance": "OBSERVED"
+          }
+        ]
+      },
+      "residualPct": 8.225,
+      "demoListed": true
+    },
+    {
+      "kind": "CONTAGION",
+      "address": "0x95401dc811bb5740090279ba06cfa8fcf6113778",
+      "lossUsd": 279315.4659,
+      "name": "Drift Lend",
+      "instrument": "LTCUSDT",
+      "marketCapUsd": 101000000,
+      "modeledDeltaPct": 0.069,
+      "markAtDetection": 42.98,
+      "markAtDecision": 42.98,
+      "marketDeltaPct": 0,
+      "sizing": {
+        "computable": true,
+        "notionalUsd": 8203.799559668236,
+        "maxLossUsd": 499.99999999999994,
+        "stopPct": 0.05755198444691031,
+        "costPct": 0.0033953846792339794,
+        "spreadPct": 0.0021953846792339797,
+        "bindingConstraint": "risk budget",
+        "inputs": [
+          {
+            "label": "Window volatility",
+            "value": 0.028775992223455154,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Window traded value (USD)",
+            "value": 11834978.164,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Spread (Corwin-Schultz on 1m candles)",
+            "value": 0.0021953846792339797,
+            "provenance": "ESTIMATED"
+          },
+          {
+            "label": "Equity",
+            "value": 100000,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Risk fraction",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Stop, in window sigmas",
+            "value": 2,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Participation cap",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Taker fee",
+            "value": 0.0006,
+            "provenance": "OBSERVED"
+          }
+        ]
+      },
+      "residualPct": 0.069,
+      "demoListed": true
+    }
+  ],
+  "evidence": [
+    {
+      "key": "receipt",
+      "ok": true,
+      "weight": 20,
+      "detail": "tx 0xde99e9a4a5f0e875b588b1abbd5714d588454a642ffbc87973ba15c6cfc5f9be succeeded in block 88"
+    },
+    {
+      "key": "unauthorised",
+      "ok": true,
+      "weight": 20,
+      "detail": "sender 0x582da3ab49af30db9ae45b70b3349790c0d7eba2 is not the owner 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    },
+    {
+      "key": "trace",
+      "ok": true,
+      "weight": 15,
+      "detail": "3 calls traced"
+    },
+    {
+      "key": "backing",
+      "ok": true,
+      "weight": 20,
+      "detail": "share price 1.0000 to 0.0000"
+    },
+    {
+      "key": "exposure",
+      "ok": true,
+      "weight": 25,
+      "detail": "DIRECT loss $986,973 at Kestrel Vault"
+    }
+  ],
+  "falsification": [
+    {
+      "key": "authorised",
+      "question": "Was the outflow authorised by the contract owner?",
+      "status": "REJECTED",
+      "blocksTrade": false
+    },
+    {
+      "key": "exposure",
+      "question": "Is the loss path quantified from on-chain state?",
+      "status": "REJECTED",
+      "blocksTrade": false
+    },
+    {
+      "key": "ai-review",
+      "question": "Does the investigator's review support the loss path?",
+      "status": "NOT_RUN",
+      "blocksTrade": false
+    }
+  ],
+  "confidence": 100,
+  "decision": "MONITOR",
+  "gate": {
+    "passed": true,
+    "checks": [
+      {
+        "key": "confidence",
+        "label": "Causal confidence",
+        "passed": true,
+        "value": "100%",
+        "threshold": "≥ 75%"
+      },
+      {
+        "key": "residual",
+        "label": "Residual edge",
+        "passed": true,
+        "value": "8.2%",
+        "threshold": "≥ 1.2%"
+      },
+      {
+        "key": "loss-bound",
+        "label": "Maximum loss bound",
+        "passed": true,
+        "value": "$500",
+        "threshold": "defined"
+      },
+      {
+        "key": "evidence",
+        "label": "Evidence packet",
+        "passed": true,
+        "value": "5 sources",
+        "threshold": "≥ 3 sources"
+      },
+      {
+        "key": "causal",
+        "label": "Causal challenge",
+        "passed": true,
+        "value": "no blocking checks",
+        "threshold": "0 blocking checks"
+      }
+    ]
+  },
+  "ai": null,
+  "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
+  "policyDecision": "TRADE_DIRECT",
+  "aiDecision": null,
+  "aiDecisionError": "decide route 502: anthropic 401: invalid x-api-key",
+  "refusals": [
+    "no model decision was available, so nothing trades"
+  ],
+  "proposed": null,
+  "agent": {
+    "decision": "MONITOR",
+    "gatePassed": false,
+    "decidedBy": "none",
+    "refusals": [
+      "no model decision was available, so nothing trades"
+    ]
+  },
+  "integrity": "5ad1b779473aa421936642d9d84cc9907db7df5711f7f6e22cdc42bea5035e88"
+}
