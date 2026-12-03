@@ -1,9 +1,9 @@
 {
   "metrics": {
-    "updatedAt": "2026-12-03T08:14:35.574Z",
+    "updatedAt": "2026-12-03T19:47:51.927Z",
     "mode": "bitget-demo",
     "executorOk": true,
-    "incidentsEvaluated": 830,
+    "incidentsEvaluated": 831,
     "eligibleNow": 0,
     "open": 0,
     "closedTrades": 3,
@@ -36,14 +36,14 @@
     "bySource": {
       "captured": 6,
       "discovered": 72,
-      "live": 581,
+      "live": 582,
       "blind": 171
     }
   },
   "exchange": {
     "account": {
-      "equity": 9986.35189974,
-      "available": 9981.71859974,
+      "equity": 9988.68053234,
+      "available": 9981.67423234,
       "marginCoin": "USDT"
     },
     "positions": [
@@ -52,13 +52,13 @@
         "side": "SHORT",
         "size": 0.14,
         "entryPrice": 678.835,
-        "markPrice": 645.74,
-        "unrealizedPnlUsd": 4.6333,
+        "markPrice": 628.79,
+        "unrealizedPnlUsd": 7.0063,
         "marginMode": "crossed",
         "leverage": 2
       }
     ],
-    "at": "2026-12-03T08:14:35.574Z"
+    "at": "2026-12-03T19:47:51.927Z"
   },
   "open": [],
   "closed": [
@@ -148,6 +148,33 @@
     }
   ],
   "recentLog": [
+    {
+      "event": "TICK",
+      "mode": "bitget-demo",
+      "evaluated": 831,
+      "eligible": 0,
+      "open": 0,
+      "closedTrades": 3,
+      "realizedPnlUsd": -2.0631,
+      "at": "2026-12-03T19:47:51.927Z",
+      "prevHash": "475f6d65d3d497fc3d5602cf571256363b9cc856377db0bf7af23a7321f3a5a6",
+      "hash": "cb0372cc2f9ed1bf4f6ef5ef2f65232ea934e89170924643fe9e6376730909ce"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "live-1-saa41a655da",
+      "source": "live",
+      "decision": "NO_TRADE",
+      "eligible": false,
+      "reasons": [
+        "decision is NO_TRADE",
+        "risk gate held",
+        "no computed position size"
+      ],
+      "at": "2026-12-03T19:47:51.927Z",
+      "prevHash": "7e3c304d1488e1946cc47b0af6565570d9e01a49bb4d55e5b266e28a27a2cd98",
+      "hash": "475f6d65d3d497fc3d5602cf571256363b9cc856377db0bf7af23a7321f3a5a6"
+    },
     {
       "event": "TICK",
       "mode": "bitget-demo",
@@ -986,36 +1013,7 @@
       "at": "2026-11-28T15:50:01.814Z",
       "prevHash": "98ebae40b9106d97210bf47933b9743783d2a62ca705fe9f7621e09701a7037c",
       "hash": "6412fdd7dcd3b88fab1b7b6c8946ca9a6bffc550c06d18fde69c16b63904fe36"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "blind-20261128154936df74-4a679253",
-      "source": "blind",
-      "decision": "MONITOR",
-      "eligible": false,
-      "reasons": [
-        "decision is MONITOR",
-        "risk gate held",
-        "no computed position size",
-        "no Bitget instrument",
-        "no side"
-      ],
-      "at": "2026-11-28T15:50:01.814Z",
-      "prevHash": "bdb59b7a6be78ea355252e15e03b9a7e66526d5493fd19f628d0fb919c114d3d",
-      "hash": "98ebae40b9106d97210bf47933b9743783d2a62ca705fe9f7621e09701a7037c"
-    },
-    {
-      "event": "TICK",
-      "mode": "bitget-demo",
-      "evaluated": 798,
-      "eligible": 0,
-      "open": 0,
-      "closedTrades": 3,
-      "realizedPnlUsd": -2.0631,
-      "at": "2026-11-28T13:25:02.305Z",
-      "prevHash": "8ca0abad889a70ee61393fb0391e5d9561941cf0fdce0a59f14646447f156c7c",
-      "hash": "bdb59b7a6be78ea355252e15e03b9a7e66526d5493fd19f628d0fb919c114d3d"
     }
   ],
-  "logEntries": 1626
+  "logEntries": 1628
 }
