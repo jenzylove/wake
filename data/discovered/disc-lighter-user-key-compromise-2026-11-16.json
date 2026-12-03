@@ -1,0 +1,43 @@
+{
+  "schema": "wake.discovered.v1",
+  "id": "disc-lighter-user-key-compromise-2026-11-16",
+  "discoveredAt": "2026-12-03T04:55:27.288Z",
+  "source": {
+    "feed": "https://api.llama.fi/hacks",
+    "record": {
+      "date": 1794787200,
+      "name": "Lighter user Key Compromise",
+      "classification": "Frontend & Infrastructure",
+      "technique": "API Key Compromised",
+      "amount": 10393057,
+      "chain": [
+        "zkLighter"
+      ],
+      "bridgeHack": false,
+      "targetType": "DeFi Protocol",
+      "source": "",
+      "returnedFunds": null,
+      "defillamaId": null,
+      "language": null,
+      "description": "On November 16, 2026, an attacker obtained API private keys belonging to an external trading entity using Lighter after its custom signing implementation reused cryptographic nonces, allowing the keys to be recovered from publicly available signatures. Although Lighter's API keys could not directly withdraw to another wallet, its authorization design permitted transfers into public pools without a separate wallet signature. The attacker exploited this functionality by creating a public pool, acquiring shares through an attacker-controlled account, transferring the victim's funds into the pool, and redeeming those shares to withdraw approximately $10.39M USDC. Lighter stated that its protocol, smart contracts, infrastructure, and official SDKs were not compromised, but subsequently changed public-pool transfers to require wallet signatures and made API-key signatures non-public"
+    },
+    "sha256": "335ea7c4f9102b18fdfed00cd37204c38f44246b329a33281e1199565df2e257"
+  },
+  "protocol": null,
+  "exposures": [],
+  "instrument": null,
+  "market": null,
+  "marketError": null,
+  "timeline": [],
+  "sizing": {
+    "computable": false,
+    "reason": "no market window"
+  },
+  "receipt": null,
+  "decision": "NO_TRADE",
+  "reason": "Discovered from the exploit feed, but no Bitget perpetual maps to the protocol or its chain, so there is nothing to trade.",
+  "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
+  "ai": null,
+  "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
+  "integrity": "cc78eec3e00aeaeffd92a57c8833ca1df3b4f8ee44fe28a798a26a11ced3205c"
+}
