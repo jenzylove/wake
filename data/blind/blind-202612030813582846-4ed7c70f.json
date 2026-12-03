@@ -1,0 +1,310 @@
+{
+  "schema": "wake.blind.incident.v1",
+  "id": "blind-202612030813582846-4ed7c70f",
+  "runId": "202612030813582846",
+  "provenance": "BLIND_TEST",
+  "chain": {
+    "id": 31337,
+    "rpc": "local anvil",
+    "block": 91,
+    "blockTimestamp": 1796285730
+  },
+  "detection": {
+    "tx": "0xe9b5c5bbbea5e5c428e6dd0d92b15c3b1857e8e13539006759e72789a07c5cdb",
+    "txs": [
+      "0xe9b5c5bbbea5e5c428e6dd0d92b15c3b1857e8e13539006759e72789a07c5cdb"
+    ],
+    "firstDetectedAt": "2026-12-03T08:14:23.220Z",
+    "victim": "0x4ed7c70f96b99c776995fb64377f0d4ab3b0e1c1",
+    "token": "0x59b670e9fa9d0a427751af201d676719a970857b",
+    "before": 880595,
+    "after": 0,
+    "detectedAt": "2026-12-03T08:14:23.220Z",
+    "latencyMs": -66780
+  },
+  "investigation": {
+    "from": "0x3963620e598df1f7f3b797ae1ca510576c32d360",
+    "to": "0x4ed7c70f96b99c776995fb64377f0d4ab3b0e1c1",
+    "selector": "0xa441d067",
+    "authorised": false,
+    "owner": "0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266",
+    "calls": [
+      {
+        "depth": 0,
+        "to": "0x4ed7c70f96b99c776995fb64377f0d4ab3b0e1c1",
+        "selector": "0xa441d067",
+        "type": "CALL"
+      },
+      {
+        "depth": 1,
+        "to": "0x59b670e9fa9d0a427751af201d676719a970857b",
+        "selector": "0x70a08231",
+        "type": "STATICCALL"
+      },
+      {
+        "depth": 1,
+        "to": "0x59b670e9fa9d0a427751af201d676719a970857b",
+        "selector": "0xa9059cbb",
+        "type": "CALL"
+      }
+    ],
+    "sharePriceBefore": 1,
+    "sharePriceAfter": 0,
+    "receiptSupplyBefore": 880595,
+    "integrators": [
+      {
+        "address": "0x9e545e3c0baab3e08cdfd552c960a1050f373042",
+        "heldSharesBefore": 455975.85,
+        "heldSharesAfter": 455975.85,
+        "collateralValueBeforeUsd": 455975.85,
+        "collateralValueAfterUsd": 0,
+        "lentUsd": 279648.2362,
+        "badDebtUsd": 279648.2362
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "kind": "DIRECT",
+      "address": "0x4ed7c70f96b99c776995fb64377f0d4ab3b0e1c1",
+      "lossUsd": 880595,
+      "name": "Nimbus Earn",
+      "instrument": "NEARUSDT",
+      "marketCapUsd": 26000000,
+      "modeledDeltaPct": 0.847,
+      "markAtDetection": 3.1355,
+      "markAtDecision": 3.1355,
+      "marketDeltaPct": 0,
+      "sizing": {
+        "computable": true,
+        "notionalUsd": 2970.667580920629,
+        "maxLossUsd": 500,
+        "stopPct": 0.1635563938105358,
+        "costPct": 0.004755942181311108,
+        "spreadPct": 0.0035559421813111075,
+        "bindingConstraint": "risk budget",
+        "inputs": [
+          {
+            "label": "Window volatility",
+            "value": 0.0817781969052679,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Window traded value (USD)",
+            "value": 132160805.78649998,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Spread (Corwin-Schultz on 1m candles)",
+            "value": 0.0035559421813111075,
+            "provenance": "ESTIMATED"
+          },
+          {
+            "label": "Equity",
+            "value": 100000,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Risk fraction",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Stop, in window sigmas",
+            "value": 2,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Participation cap",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Taker fee",
+            "value": 0.0006,
+            "provenance": "OBSERVED"
+          }
+        ]
+      },
+      "residualPct": 0.847,
+      "demoListed": true
+    },
+    {
+      "kind": "CONTAGION",
+      "address": "0x9e545e3c0baab3e08cdfd552c960a1050f373042",
+      "lossUsd": 279648.2362,
+      "name": "Fjord Lend",
+      "instrument": "ADAUSDT",
+      "marketCapUsd": 66000000,
+      "modeledDeltaPct": 0.106,
+      "markAtDetection": 0.1407,
+      "markAtDecision": 0.1407,
+      "marketDeltaPct": 0,
+      "sizing": {
+        "computable": true,
+        "notionalUsd": 7049.488263442544,
+        "maxLossUsd": 500,
+        "stopPct": 0.06717823859105987,
+        "costPct": 0.0037488955943980494,
+        "spreadPct": 0.0025488955943980493,
+        "bindingConstraint": "risk budget",
+        "inputs": [
+          {
+            "label": "Window volatility",
+            "value": 0.033589119295529934,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Window traded value (USD)",
+            "value": 53192251.7967,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Spread (Corwin-Schultz on 1m candles)",
+            "value": 0.0025488955943980493,
+            "provenance": "ESTIMATED"
+          },
+          {
+            "label": "Equity",
+            "value": 100000,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Risk fraction",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Stop, in window sigmas",
+            "value": 2,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Participation cap",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Taker fee",
+            "value": 0.0006,
+            "provenance": "OBSERVED"
+          }
+        ]
+      },
+      "residualPct": 0.106,
+      "demoListed": true
+    }
+  ],
+  "evidence": [
+    {
+      "key": "receipt",
+      "ok": true,
+      "weight": 20,
+      "detail": "tx 0xe9b5c5bbbea5e5c428e6dd0d92b15c3b1857e8e13539006759e72789a07c5cdb succeeded in block 91"
+    },
+    {
+      "key": "unauthorised",
+      "ok": true,
+      "weight": 20,
+      "detail": "sender 0x3963620e598df1f7f3b797ae1ca510576c32d360 is not the owner 0xf39Fd6e51aad88F6F4ce6aB8827279cffFb92266"
+    },
+    {
+      "key": "trace",
+      "ok": true,
+      "weight": 15,
+      "detail": "3 calls traced"
+    },
+    {
+      "key": "backing",
+      "ok": true,
+      "weight": 20,
+      "detail": "share price 1.0000 to 0.0000"
+    },
+    {
+      "key": "exposure",
+      "ok": true,
+      "weight": 25,
+      "detail": "DIRECT loss $880,595 at Nimbus Earn"
+    }
+  ],
+  "falsification": [
+    {
+      "key": "authorised",
+      "question": "Was the outflow authorised by the contract owner?",
+      "status": "REJECTED",
+      "blocksTrade": false
+    },
+    {
+      "key": "exposure",
+      "question": "Is the loss path quantified from on-chain state?",
+      "status": "REJECTED",
+      "blocksTrade": false
+    },
+    {
+      "key": "ai-review",
+      "question": "Does the investigator's review support the loss path?",
+      "status": "NOT_RUN",
+      "blocksTrade": false
+    }
+  ],
+  "confidence": 100,
+  "decision": "MONITOR",
+  "gate": {
+    "passed": false,
+    "checks": [
+      {
+        "key": "confidence",
+        "label": "Causal confidence",
+        "passed": true,
+        "value": "100%",
+        "threshold": "≥ 75%"
+      },
+      {
+        "key": "residual",
+        "label": "Residual edge",
+        "passed": false,
+        "value": "0.8%",
+        "threshold": "≥ 1.2%"
+      },
+      {
+        "key": "loss-bound",
+        "label": "Maximum loss bound",
+        "passed": true,
+        "value": "$500",
+        "threshold": "defined"
+      },
+      {
+        "key": "evidence",
+        "label": "Evidence packet",
+        "passed": true,
+        "value": "5 sources",
+        "threshold": "≥ 3 sources"
+      },
+      {
+        "key": "causal",
+        "label": "Causal challenge",
+        "passed": true,
+        "value": "no blocking checks",
+        "threshold": "0 blocking checks"
+      }
+    ]
+  },
+  "ai": null,
+  "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
+  "policyDecision": "NO_TRADE",
+  "aiDecision": null,
+  "aiDecisionError": "decide route 502: anthropic 401: invalid x-api-key",
+  "refusals": [
+    "no model decision was available, so nothing trades"
+  ],
+  "proposed": null,
+  "agent": {
+    "decision": "MONITOR",
+    "gatePassed": false,
+    "decidedBy": "none",
+    "refusals": [
+      "no model decision was available, so nothing trades"
+    ]
+  },
+  "integrity": "6c279c2e5aea1f38f82335b8ff91012bd7db31d459cb95dd481244d62e060a52"
+}
