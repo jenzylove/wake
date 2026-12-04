@@ -1,0 +1,50 @@
+{
+  "schema": "wake.discovered.v1",
+  "id": "disc-hydration-lending-2026-12-03",
+  "discoveredAt": "2026-12-04T22:28:23.567Z",
+  "source": {
+    "feed": "https://api.llama.fi/hacks",
+    "record": {
+      "date": 1796256000,
+      "name": "Hydration Lending",
+      "classification": "Access Control",
+      "technique": "Caller Impersonation",
+      "amount": 2230000,
+      "chain": [
+        "Hydration"
+      ],
+      "bridgeHack": false,
+      "targetType": "DeFi Protocol",
+      "source": "",
+      "returnedFunds": null,
+      "defillamaId": "6271",
+      "language": "Rust",
+      "description": "On December 3, 2026, an attacker exploited a vulnerability in Hydration's EVM runtime that allowed impersonation of address(0), gaining unauthorized administrative access to the SPY oracle receiver. The attacker authorized a malicious Wormhole price emitter and submitted a forged update valuing SPY at $2 billion per token. Using 0.01 SPY as collateral, the attacker executed 19 undercollateralized borrows across 17 assets, extracting approximately $2.23M. Hydration paused affected operations, disabled the compromised path, and initiated recovery measures for assets remaining on-chain"
+    },
+    "sha256": "419e88cadcf28ad5fa9fe373ff7e6ef83c70afae71974cadbecc7234b84760dd"
+  },
+  "protocol": {
+    "id": "6271",
+    "name": "Hydration Lending",
+    "slug": "hydration-lending",
+    "symbol": "HDX",
+    "category": "Lending",
+    "mcapUsd": null
+  },
+  "exposures": [],
+  "instrument": null,
+  "market": null,
+  "marketError": null,
+  "timeline": [],
+  "sizing": {
+    "computable": false,
+    "reason": "no market window"
+  },
+  "receipt": null,
+  "decision": "NO_TRADE",
+  "reason": "Discovered from the exploit feed, but no Bitget perpetual maps to the protocol or its chain, so there is nothing to trade.",
+  "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
+  "ai": null,
+  "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
+  "integrity": "ce1fe8013c97cc20b7b5ff8ab808f899e1d509335e02deb5c61d77f959b03918"
+}
