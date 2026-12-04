@@ -1,0 +1,121 @@
+{
+  "schema": "wake.live.incident.v1",
+  "eventClass": "SUPPLY_TO_EXCHANGE",
+  "id": "live-1-s642ed9ac6f",
+  "provenance": "REAL_CAPTURE",
+  "numbersProvenance": "COMPUTED",
+  "detectedAt": "2026-12-04T10:25:22.384Z",
+  "chain": {
+    "id": "1",
+    "name": "ethereum"
+  },
+  "detection": {
+    "tx": "0x642ed9ac6fb829efe7ba461e376a695dd2d3e86c8f44b7df71729b365a63be2c",
+    "txs": [
+      "0x642ed9ac6fb829efe7ba461e376a695dd2d3e86c8f44b7df71729b365a63be2c"
+    ],
+    "fundingTx": "0xbf375c1b17e36e41380f06ee17557248e685883102a8ff19a54c7b1a87bcc646",
+    "block": 26555522,
+    "contract": "0x77fb357f55bef5a70d30663955f8c9f35794df0e",
+    "recipient": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "exchange": "Coinbase",
+    "hubSource": "public label",
+    "asset": "PEPE",
+    "amount": 200030000000,
+    "approxUsd": 648817,
+    "balanceRemovedShare": 0.2264
+  },
+  "depositor": {
+    "address": "0x77fb357f55bef5a70d30663955f8c9f35794df0e",
+    "isContract": false,
+    "transactionCount": 2893,
+    "balanceBefore": 883594164675.7296,
+    "shareOfBalanceSent": 0.2264,
+    "shareOfSupply": 0.000475,
+    "viaDepositAddress": "0xa84bf8791f0929b6d40b83ff52629009e601d7d2"
+  },
+  "instrument": "PEPEUSDT",
+  "market": {
+    "movePct": -0.455,
+    "roundTripCostPct": 0.1262,
+    "book": {
+      "bid": 0.0000032405,
+      "ask": 0.0000032407
+    },
+    "dailySigma": 0.055012,
+    "dailyVolumeUsd": 619244843,
+    "bitgetVolume24hUsd": 40082153
+  },
+  "sizing": {
+    "computable": true,
+    "notionalUsd": 4311.331925249013,
+    "maxLossUsd": 500,
+    "stopPct": 0.11002414382297751,
+    "costPct": 0.005949297486837933,
+    "spreadPct": 0.004749297486837933,
+    "bindingConstraint": "risk budget",
+    "inputs": [
+      {
+        "label": "Window volatility",
+        "value": 0.055012071911488755,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Window traded value (USD)",
+        "value": 40082153.3493955,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Spread (Corwin-Schultz on 1m candles)",
+        "value": 0.004749297486837933,
+        "provenance": "ESTIMATED"
+      },
+      {
+        "label": "Equity",
+        "value": 100000,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Risk fraction",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Stop, in window sigmas",
+        "value": 2,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Participation cap",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Taker fee",
+        "value": 0.0006,
+        "provenance": "OBSERVED"
+      }
+    ]
+  },
+  "modeledDeltaPct": 0.178,
+  "marketDeltaPct": 0.455,
+  "minEdgePct": 0.379,
+  "decision": "NO_TRADE",
+  "aiDecision": null,
+  "aiDecisionError": null,
+  "refusals": [
+    "edge -0.28% is below the 0.379% bar"
+  ],
+  "proposed": null,
+  "agent": {
+    "decision": "NO_TRADE",
+    "gatePassed": false,
+    "decidedBy": "code (Claude not consulted: no trade was possible)",
+    "refusals": [
+      "edge -0.28% is below the 0.379% bar"
+    ],
+    "instrument": "PEPEUSDT",
+    "side": "SHORT"
+  },
+  "integrity": "cd50f81da19fafe5e7683fcd9ed80ac410bec92457aa85bb1deef8bd880a8da1"
+}

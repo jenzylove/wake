@@ -1,53 +1,42 @@
 {
   "chains": {
     "1": {
-      "lastBlock": 26551794,
-      "scannedAt": "2026-12-03T19:45:44.245Z",
+      "lastBlock": 26556164,
+      "scannedAt": "2026-12-04T10:23:25.195Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "8453": {
-      "lastBlock": 65683844,
-      "scannedAt": "2026-12-03T19:46:02.796Z",
+      "lastBlock": 65947148,
+      "scannedAt": "2026-12-04T10:23:49.284Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 529871953,
-      "scannedAt": "2026-12-03T19:47:43.171Z",
+      "lastBlock": 530074622,
+      "scannedAt": "2026-12-04T10:25:14.983Z",
       "logCoverageComplete": true,
-      "evidenceComplete": false,
+      "evidenceComplete": true,
       "failedRanges": [],
-      "confirmationErrors": [
-        {
-          "tx": "0xf060955607b6f454f26ca0c546f17b456f24d93cba1c4c86b64a95cb32f652aa",
-          "block": 529846129,
-          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
-        },
-        {
-          "tx": "0x56370bf15570b56c3960a3b40cefce5bce5b0791ac8257a62842cd5f9e1f2ebd",
-          "block": 529854093,
-          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
-        }
-      ]
+      "confirmationErrors": []
     }
   },
   "lastRun": {
-    "at": "2026-12-03T19:45:23.394Z",
-    "ethUsd": 1577.76,
+    "at": "2026-12-04T10:22:50.748Z",
+    "ethUsd": 1569.95,
     "chains": {
       "1": {
         "name": "ethereum",
-        "from": 26550894,
-        "to": 26551794,
+        "from": 26555264,
+        "to": 26556164,
         "blocks": 901,
-        "skipped": 6907,
-        "largeTransfers": 3372,
-        "recurringSenders": 439,
+        "skipped": 3470,
+        "largeTransfers": 3466,
+        "recurringSenders": 392,
         "rejectedCandidates": 14,
         "drains": 0,
         "logCoverageComplete": true,
@@ -57,47 +46,42 @@
       },
       "8453": {
         "name": "base",
-        "from": 65678444,
-        "to": 65683844,
+        "from": 65941748,
+        "to": 65947148,
         "blocks": 5401,
-        "skipped": 463708,
-        "largeTransfers": 189,
-        "recurringSenders": 15,
-        "rejectedCandidates": 14,
-        "drains": 0,
+        "skipped": 257904,
+        "largeTransfers": 325,
+        "recurringSenders": 24,
+        "rejectedCandidates": 13,
+        "drains": 1,
         "logCoverageComplete": true,
         "evidenceComplete": true,
         "failedRanges": [],
         "confirmationErrors": []
       },
       "42161": {
-        "lastError": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
         "name": "arbitrum",
-        "from": 529828753,
-        "to": 529871953,
+        "from": 530031422,
+        "to": 530074622,
         "blocks": 43201,
-        "skipped": 307003,
-        "largeTransfers": 225,
-        "recurringSenders": 25,
-        "rejectedCandidates": 12,
+        "skipped": 159469,
+        "largeTransfers": 154,
+        "recurringSenders": 20,
+        "rejectedCandidates": 14,
         "drains": 0,
         "logCoverageComplete": true,
-        "evidenceComplete": false,
+        "evidenceComplete": true,
         "failedRanges": [],
-        "confirmationErrors": [
-          {
-            "tx": "0xf060955607b6f454f26ca0c546f17b456f24d93cba1c4c86b64a95cb32f652aa",
-            "block": 529846129,
-            "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
-          },
-          {
-            "tx": "0x56370bf15570b56c3960a3b40cefce5bce5b0791ac8257a62842cd5f9e1f2ebd",
-            "block": 529854093,
-            "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
-          }
-        ]
+        "confirmationErrors": []
       }
     },
-    "opened": []
+    "opened": [
+      {
+        "id": "live-8453-05632b726c",
+        "decision": "MONITOR",
+        "usd": 602732,
+        "protocol": null
+      }
+    ]
   }
 }
