@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-12-05T10:59:38.798Z",
+  "updatedAt": "2026-12-05T19:27:57.208Z",
   "minUsd": 250000,
   "chains": {
     "1": {
       "name": "ethereum",
-      "from": 26562623,
-      "to": 26563523,
+      "from": 26565155,
+      "to": 26566055,
       "blocks": 901,
-      "skipped": 1797,
-      "largeTransfers": 2314,
-      "recurringSenders": 254,
-      "rejectedCandidates": 14,
-      "drains": 0,
+      "skipped": 1632,
+      "largeTransfers": 2171,
+      "recurringSenders": 224,
+      "rejectedCandidates": 12,
+      "drains": 2,
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -19,13 +19,13 @@
     },
     "8453": {
       "name": "base",
-      "from": 66384267,
-      "to": 66389667,
+      "from": 66536558,
+      "to": 66541958,
       "blocks": 5401,
-      "skipped": 156910,
-      "largeTransfers": 105,
-      "recurringSenders": 12,
-      "rejectedCandidates": 13,
+      "skipped": 146891,
+      "largeTransfers": 17,
+      "recurringSenders": 4,
+      "rejectedCandidates": 3,
       "drains": 1,
       "logCoverageComplete": true,
       "evidenceComplete": true,
@@ -34,12 +34,12 @@
     },
     "42161": {
       "name": "arbitrum",
-      "from": 530378136,
-      "to": 530421336,
+      "from": 530500149,
+      "to": 530543349,
       "blocks": 43201,
-      "skipped": 83553,
-      "largeTransfers": 182,
-      "recurringSenders": 21,
+      "skipped": 78813,
+      "largeTransfers": 160,
+      "recurringSenders": 26,
       "rejectedCandidates": 14,
       "drains": 0,
       "logCoverageComplete": true,
@@ -50,24 +50,24 @@
   },
   "scanned": {
     "1": {
-      "lastBlock": 26563523,
-      "scannedAt": "2026-12-05T10:58:29.028Z",
+      "lastBlock": 26566055,
+      "scannedAt": "2026-12-05T19:26:07.038Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "8453": {
-      "lastBlock": 66389667,
-      "scannedAt": "2026-12-05T10:58:41.190Z",
+      "lastBlock": 66541958,
+      "scannedAt": "2026-12-05T19:26:23.642Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 530421336,
-      "scannedAt": "2026-12-05T10:59:35.142Z",
+      "lastBlock": 530543349,
+      "scannedAt": "2026-12-05T19:27:48.814Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -75,6 +75,227 @@
     }
   },
   "incidents": [
+    {
+      "id": "live-1-s1b43ffcab8",
+      "eventClass": "SUPPLY_TO_EXCHANGE",
+      "detectedAt": "2026-12-05T19:27:56.789Z",
+      "chain": "ethereum",
+      "tx": "0x1b43ffcab8bec7ad8fdf1c8cfcd7cf22a29880d4d7fd77651b0141325eefbda7",
+      "contract": "0x74da35e09d904eb63ba9de2f6e6be4f8cfe7771c",
+      "asset": "UNI",
+      "approxUsd": 1173141,
+      "removedShare": 0.6799,
+      "protocol": null,
+      "instrument": "UNIUSDT",
+      "exchange": "Coinbase",
+      "depositor": {
+        "address": "0x74da35e09d904eb63ba9de2f6e6be4f8cfe7771c",
+        "isContract": false,
+        "transactionCount": 65,
+        "balanceBefore": 469139.2475503856,
+        "shareOfBalanceSent": 0.6799,
+        "shareOfSupply": 0.000319,
+        "viaDepositAddress": null
+      },
+      "decision": "NO_TRADE",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "edge 0.32% is below the 0.442% bar"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": 0.378,
+      "marketDeltaPct": 0.054,
+      "minEdgePct": 0.442,
+      "exposureMeasured": false,
+      "sizing": {
+        "computable": true,
+        "notionalUsd": 2450.7359204436966,
+        "maxLossUsd": 500,
+        "stopPct": 0.19672959864011763,
+        "costPct": 0.007290751259302309,
+        "spreadPct": 0.006090751259302309,
+        "bindingConstraint": "risk budget",
+        "inputs": [
+          {
+            "label": "Window volatility",
+            "value": 0.09836479932005882,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Window traded value (USD)",
+            "value": 19174419.947999995,
+            "provenance": "OBSERVED"
+          },
+          {
+            "label": "Spread (Corwin-Schultz on 1m candles)",
+            "value": 0.006090751259302309,
+            "provenance": "ESTIMATED"
+          },
+          {
+            "label": "Equity",
+            "value": 100000,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Risk fraction",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Stop, in window sigmas",
+            "value": 2,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Participation cap",
+            "value": 0.005,
+            "provenance": "ASSUMED"
+          },
+          {
+            "label": "Taker fee",
+            "value": 0.0006,
+            "provenance": "OBSERVED"
+          }
+        ]
+      },
+      "falsification": [],
+      "ai": null
+    },
+    {
+      "id": "live-8453-a62f85a586",
+      "eventClass": "DRAIN",
+      "detectedAt": "2026-12-05T19:26:23.638Z",
+      "chain": "base",
+      "tx": "0xa62f85a586d1a61b1a2bc8b53134e9dc5010c254e63d394b41e8dcba977e41ff",
+      "contract": "0xce43851485f437005ef3c1821e250c4d3c53b946",
+      "asset": "USDC",
+      "approxUsd": 382100,
+      "removedShare": 0.9927,
+      "protocol": null,
+      "instrument": null,
+      "exchange": null,
+      "depositor": null,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "no listed instrument to trade, so there is nothing to decide"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": null,
+      "marketDeltaPct": 0,
+      "minEdgePct": null,
+      "exposureMeasured": true,
+      "sizing": null,
+      "falsification": [
+        {
+          "key": "loss-path",
+          "question": "Is the loss path measured from chain state?",
+          "status": "REJECTED",
+          "blocksTrade": false
+        },
+        {
+          "key": "market",
+          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
+          "status": "UNRESOLVED",
+          "blocksTrade": true
+        }
+      ],
+      "ai": null
+    },
+    {
+      "id": "live-1-ad19655c62",
+      "eventClass": "DRAIN",
+      "detectedAt": "2026-12-05T19:26:07.026Z",
+      "chain": "ethereum",
+      "tx": "0xad19655c62e60732aa19b99607e71867ef220997117f7f9f099cfb125a6aa806",
+      "contract": "0x8454d827b30df013932f921c48e21b1ea2e79181",
+      "asset": "USDC",
+      "approxUsd": 23477150,
+      "removedShare": 0.8728,
+      "protocol": null,
+      "instrument": null,
+      "exchange": null,
+      "depositor": null,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "no listed instrument to trade, so there is nothing to decide"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": null,
+      "marketDeltaPct": 0,
+      "minEdgePct": null,
+      "exposureMeasured": true,
+      "sizing": null,
+      "falsification": [
+        {
+          "key": "loss-path",
+          "question": "Is the loss path measured from chain state?",
+          "status": "REJECTED",
+          "blocksTrade": false
+        },
+        {
+          "key": "market",
+          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
+          "status": "UNRESOLVED",
+          "blocksTrade": true
+        }
+      ],
+      "ai": null
+    },
+    {
+      "id": "live-1-b9cb32f1d8",
+      "eventClass": "DRAIN",
+      "detectedAt": "2026-12-05T19:26:06.685Z",
+      "chain": "ethereum",
+      "tx": "0xb9cb32f1d8af1b9e9e340af411640fdfb53786fe184982b58271ec2e2f0c79da",
+      "contract": "0xc39a5a616f0ad1ff45077fa2de3f79ab8eb8b8b9",
+      "asset": "USDC",
+      "approxUsd": 47829530,
+      "removedShare": 1,
+      "protocol": null,
+      "instrument": null,
+      "exchange": null,
+      "depositor": null,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "no listed instrument to trade, so there is nothing to decide"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": null,
+      "marketDeltaPct": 0,
+      "minEdgePct": null,
+      "exposureMeasured": true,
+      "sizing": null,
+      "falsification": [
+        {
+          "key": "loss-path",
+          "question": "Is the loss path measured from chain state?",
+          "status": "REJECTED",
+          "blocksTrade": false
+        },
+        {
+          "key": "market",
+          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
+          "status": "UNRESOLVED",
+          "blocksTrade": true
+        }
+      ],
+      "ai": null
+    },
     {
       "id": "live-8453-6f498b7224",
       "eventClass": "DRAIN",
@@ -2988,194 +3209,25 @@
         }
       ],
       "ai": null
-    },
-    {
-      "id": "live-1-4b72bb2ee3",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-22T16:30:12.228Z",
-      "chain": "ethereum",
-      "tx": "0x4b72bb2ee31bf27fcbf1ca10f53ec96424f85231288550ecb05ecaa5f3b8b70c",
-      "contract": "0x100ae042ef0ea159ecc3513e9a378ff21f3829ba",
-      "asset": "USDC",
-      "approxUsd": 6091130,
-      "removedShare": 1,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
-    },
-    {
-      "id": "live-8453-e03fe38c82",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-22T08:21:49.947Z",
-      "chain": "base",
-      "tx": "0xe03fe38c82409034f6ded862b5059aba134e61aececfcbbcd5ec1d19eb711de4",
-      "contract": "0x1fdb12117cc1a53ca0c726e34ed81b023ca7b8a5",
-      "asset": "WETH",
-      "approxUsd": 253916,
-      "removedShare": 0.8939,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
-    },
-    {
-      "id": "live-8453-d5dbadb3f8",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-22T08:21:49.208Z",
-      "chain": "base",
-      "tx": "0xd5dbadb3f804c7e93f837c0f3643651f8c3db680e3daf29d309609dab37b30bb",
-      "contract": "0x70687568bf32563af927a34057cf28c019e51921",
-      "asset": "USDC",
-      "approxUsd": 325890,
-      "removedShare": 1,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
-    },
-    {
-      "id": "live-8453-1055047c33",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-22T00:32:21.594Z",
-      "chain": "base",
-      "tx": "0x1055047c3303226e23934b47e7b14af99ac154e42f221f4f20f1b98fd76d7734",
-      "contract": "0x88dbbb53aa3253afd45b4ff1b40a84e36608b212",
-      "asset": "WETH",
-      "approxUsd": 318241,
-      "removedShare": 0.656,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
     }
   ],
   "supply": {
-    "at": "2026-12-05T10:59:38.785Z",
-    "from": 26562630,
-    "to": 26563530,
+    "at": "2026-12-05T19:27:57.191Z",
+    "from": 26565166,
+    "to": 26566066,
     "blocks": 901,
-    "transfers": 68,
+    "transfers": 78,
     "hubs": 8,
     "inferredHubs": 0,
-    "deposits": 0,
+    "deposits": 1,
     "minUsd": 500000,
-    "opened": []
+    "opened": [
+      {
+        "id": "live-1-s1b43ffcab8",
+        "token": "UNI",
+        "usd": 1173141,
+        "decision": "NO_TRADE"
+      }
+    ]
   }
 }
