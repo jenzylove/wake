@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-05T01:59:43.746Z",
+  "updatedAt": "2026-12-05T10:59:38.798Z",
   "minUsd": 250000,
   "chains": {
     "1": {
       "name": "ethereum",
-      "from": 26559926,
-      "to": 26560826,
+      "from": 26562623,
+      "to": 26563523,
       "blocks": 901,
-      "skipped": 1096,
-      "largeTransfers": 7404,
-      "recurringSenders": 558,
+      "skipped": 1797,
+      "largeTransfers": 2314,
+      "recurringSenders": 254,
       "rejectedCandidates": 14,
       "drains": 0,
       "logCoverageComplete": true,
@@ -19,14 +19,14 @@
     },
     "8453": {
       "name": "base",
-      "from": 66221957,
-      "to": 66227357,
+      "from": 66384267,
+      "to": 66389667,
       "blocks": 5401,
-      "skipped": 114225,
-      "largeTransfers": 305,
-      "recurringSenders": 33,
-      "rejectedCandidates": 14,
-      "drains": 0,
+      "skipped": 156910,
+      "largeTransfers": 105,
+      "recurringSenders": 12,
+      "rejectedCandidates": 13,
+      "drains": 1,
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -34,12 +34,12 @@
     },
     "42161": {
       "name": "arbitrum",
-      "from": 530251383,
-      "to": 530294583,
+      "from": 530378136,
+      "to": 530421336,
       "blocks": 43201,
-      "skipped": 52455,
-      "largeTransfers": 498,
-      "recurringSenders": 66,
+      "skipped": 83553,
+      "largeTransfers": 182,
+      "recurringSenders": 21,
       "rejectedCandidates": 14,
       "drains": 0,
       "logCoverageComplete": true,
@@ -50,24 +50,24 @@
   },
   "scanned": {
     "1": {
-      "lastBlock": 26560826,
-      "scannedAt": "2026-12-05T01:57:27.136Z",
+      "lastBlock": 26563523,
+      "scannedAt": "2026-12-05T10:58:29.028Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "8453": {
-      "lastBlock": 66227357,
-      "scannedAt": "2026-12-05T01:57:38.564Z",
+      "lastBlock": 66389667,
+      "scannedAt": "2026-12-05T10:58:41.190Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 530294583,
-      "scannedAt": "2026-12-05T01:59:15.322Z",
+      "lastBlock": 530421336,
+      "scannedAt": "2026-12-05T10:59:35.142Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -75,6 +75,50 @@
     }
   },
   "incidents": [
+    {
+      "id": "live-8453-6f498b7224",
+      "eventClass": "DRAIN",
+      "detectedAt": "2026-12-05T10:58:41.188Z",
+      "chain": "base",
+      "tx": "0x6f498b72247bc1b18fb4f31bc52268d3e6ec761e57d6bfe40a9e6ae795c19429",
+      "contract": "0xd3ec0e34aa628c66083759fe35e45ccf73a76d28",
+      "asset": "USDC",
+      "approxUsd": 368212,
+      "removedShare": 0.9689,
+      "protocol": null,
+      "instrument": null,
+      "exchange": null,
+      "depositor": null,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "no listed instrument to trade, so there is nothing to decide"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": null,
+      "marketDeltaPct": 0,
+      "minEdgePct": null,
+      "exposureMeasured": true,
+      "sizing": null,
+      "falsification": [
+        {
+          "key": "loss-path",
+          "question": "Is the loss path measured from chain state?",
+          "status": "REJECTED",
+          "blocksTrade": false
+        },
+        {
+          "key": "market",
+          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
+          "status": "UNRESOLVED",
+          "blocksTrade": true
+        }
+      ],
+      "ai": null
+    },
     {
       "id": "live-1-s02ce0a65a9",
       "eventClass": "SUPPLY_TO_EXCHANGE",
@@ -3120,75 +3164,18 @@
         }
       ],
       "ai": null
-    },
-    {
-      "id": "live-8453-b8c6b81b1f",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-21T19:36:09.318Z",
-      "chain": "base",
-      "tx": "0xb8c6b81b1fa892abb17928982aed9ddf37758af3732b4b917fb105a9efa7ce3c",
-      "contract": "0x78bbcfecdc6aa6b80235972f97f2c2db1b72ae97",
-      "asset": "WETH",
-      "approxUsd": 320122,
-      "removedShare": 1,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
     }
   ],
   "supply": {
-    "at": "2026-12-05T01:59:43.732Z",
-    "from": 26559936,
-    "to": 26560836,
+    "at": "2026-12-05T10:59:38.785Z",
+    "from": 26562630,
+    "to": 26563530,
     "blocks": 901,
-    "transfers": 232,
-    "hubs": 9,
-    "inferredHubs": 1,
-    "deposits": 2,
+    "transfers": 68,
+    "hubs": 8,
+    "inferredHubs": 0,
+    "deposits": 0,
     "minUsd": 500000,
-    "opened": [
-      {
-        "id": "live-1-s62bd954d70",
-        "token": "UNI",
-        "usd": 2531900,
-        "decision": "NO_TRADE"
-      },
-      {
-        "id": "live-1-s02ce0a65a9",
-        "token": "LINK",
-        "usd": 584050,
-        "decision": "NO_TRADE"
-      }
-    ]
+    "opened": []
   }
 }
