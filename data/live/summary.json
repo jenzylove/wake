@@ -1,32 +1,44 @@
 {
-  "updatedAt": "2026-12-05T19:27:57.208Z",
+  "updatedAt": "2026-12-06T01:08:34.892Z",
   "minUsd": 250000,
   "chains": {
     "1": {
+      "lastError": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:",
       "name": "ethereum",
-      "from": 26565155,
-      "to": 26566055,
+      "from": 26566849,
+      "to": 26567749,
       "blocks": 901,
-      "skipped": 1632,
-      "largeTransfers": 2171,
-      "recurringSenders": 224,
-      "rejectedCandidates": 12,
-      "drains": 2,
+      "skipped": 794,
+      "largeTransfers": 1347,
+      "recurringSenders": 159,
+      "rejectedCandidates": 11,
+      "drains": 1,
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x284cb3e42c0b6df91d8ce67651be5c80b4b2ec4696677bed65caded9d9e389a6",
+          "block": 26567421,
+          "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        },
+        {
+          "tx": "0x6a9db7f9c4c731ef524e7bc6ff34a4c24904e932268421ac0019a33af7708b64",
+          "block": 26567451,
+          "error": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:"
+        }
+      ]
     },
     "8453": {
       "name": "base",
-      "from": 66536558,
-      "to": 66541958,
+      "from": 66638897,
+      "to": 66644297,
       "blocks": 5401,
-      "skipped": 146891,
-      "largeTransfers": 17,
-      "recurringSenders": 4,
-      "rejectedCandidates": 3,
-      "drains": 1,
+      "skipped": 96939,
+      "largeTransfers": 142,
+      "recurringSenders": 10,
+      "rejectedCandidates": 8,
+      "drains": 0,
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -34,12 +46,12 @@
     },
     "42161": {
       "name": "arbitrum",
-      "from": 530500149,
-      "to": 530543349,
+      "from": 530578085,
+      "to": 530621285,
       "blocks": 43201,
-      "skipped": 78813,
-      "largeTransfers": 160,
-      "recurringSenders": 26,
+      "skipped": 34736,
+      "largeTransfers": 73,
+      "recurringSenders": 12,
       "rejectedCandidates": 14,
       "drains": 0,
       "logCoverageComplete": true,
@@ -50,24 +62,35 @@
   },
   "scanned": {
     "1": {
-      "lastBlock": 26566055,
-      "scannedAt": "2026-12-05T19:26:07.038Z",
+      "lastBlock": 26567749,
+      "scannedAt": "2026-12-06T01:07:15.115Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x284cb3e42c0b6df91d8ce67651be5c80b4b2ec4696677bed65caded9d9e389a6",
+          "block": 26567421,
+          "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        },
+        {
+          "tx": "0x6a9db7f9c4c731ef524e7bc6ff34a4c24904e932268421ac0019a33af7708b64",
+          "block": 26567451,
+          "error": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:"
+        }
+      ]
     },
     "8453": {
-      "lastBlock": 66541958,
-      "scannedAt": "2026-12-05T19:26:23.642Z",
+      "lastBlock": 66644297,
+      "scannedAt": "2026-12-06T01:07:21.892Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 530543349,
-      "scannedAt": "2026-12-05T19:27:48.814Z",
+      "lastBlock": 530621285,
+      "scannedAt": "2026-12-06T01:08:31.164Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -75,6 +98,50 @@
     }
   },
   "incidents": [
+    {
+      "id": "live-1-037bc04847",
+      "eventClass": "DRAIN",
+      "detectedAt": "2026-12-06T01:07:15.113Z",
+      "chain": "ethereum",
+      "tx": "0x037bc04847073e69d8bcf9e8bbd862f7b5ffb8c6a53857edea92e9a5a2eb0bcd",
+      "contract": "0x5f65f7b609678448494de4c87521cdf6cef1e932",
+      "asset": "USDT",
+      "approxUsd": 10000000,
+      "removedShare": 0.8741,
+      "protocol": null,
+      "instrument": null,
+      "exchange": null,
+      "depositor": null,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "confidence": null,
+      "side": "SHORT",
+      "proposed": null,
+      "refusals": [
+        "no listed instrument to trade, so there is nothing to decide"
+      ],
+      "aiDecision": null,
+      "modeledDeltaPct": null,
+      "marketDeltaPct": 0,
+      "minEdgePct": null,
+      "exposureMeasured": true,
+      "sizing": null,
+      "falsification": [
+        {
+          "key": "loss-path",
+          "question": "Is the loss path measured from chain state?",
+          "status": "REJECTED",
+          "blocksTrade": false
+        },
+        {
+          "key": "market",
+          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
+          "status": "UNRESOLVED",
+          "blocksTrade": true
+        }
+      ],
+      "ai": null
+    },
     {
       "id": "live-1-s1b43ffcab8",
       "eventClass": "SUPPLY_TO_EXCHANGE",
@@ -3165,69 +3232,18 @@
         }
       ],
       "ai": null
-    },
-    {
-      "id": "live-8453-36778fafd8",
-      "eventClass": "DRAIN",
-      "detectedAt": "2026-11-22T16:30:29.635Z",
-      "chain": "base",
-      "tx": "0x36778fafd82cf109ca0fe6cf73c154e531330e73e12c60f2f44ed54e4b01b64c",
-      "contract": "0x8454d827b30df013932f921c48e21b1ea2e79181",
-      "asset": "USDC",
-      "approxUsd": 4826693,
-      "removedShare": 1,
-      "protocol": null,
-      "instrument": null,
-      "exchange": null,
-      "depositor": null,
-      "decision": "MONITOR",
-      "gatePassed": false,
-      "confidence": null,
-      "side": "SHORT",
-      "proposed": null,
-      "refusals": [
-        "no listed instrument to trade, so there is nothing to decide"
-      ],
-      "aiDecision": null,
-      "modeledDeltaPct": null,
-      "marketDeltaPct": 0,
-      "minEdgePct": null,
-      "exposureMeasured": true,
-      "sizing": null,
-      "falsification": [
-        {
-          "key": "loss-path",
-          "question": "Is the loss path measured from chain state?",
-          "status": "REJECTED",
-          "blocksTrade": false
-        },
-        {
-          "key": "market",
-          "question": "Is there a listed instrument and a market capitalisation to size the consequence against?",
-          "status": "UNRESOLVED",
-          "blocksTrade": true
-        }
-      ],
-      "ai": null
     }
   ],
   "supply": {
-    "at": "2026-12-05T19:27:57.191Z",
-    "from": 26565166,
-    "to": 26566066,
+    "at": "2026-12-06T01:08:34.872Z",
+    "from": 26566866,
+    "to": 26567766,
     "blocks": 901,
-    "transfers": 78,
+    "transfers": 60,
     "hubs": 8,
     "inferredHubs": 0,
-    "deposits": 1,
+    "deposits": 0,
     "minUsd": 500000,
-    "opened": [
-      {
-        "id": "live-1-s1b43ffcab8",
-        "token": "UNI",
-        "usd": 1173141,
-        "decision": "NO_TRADE"
-      }
-    ]
+    "opened": []
   }
 }

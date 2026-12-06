@@ -1,24 +1,35 @@
 {
   "chains": {
     "1": {
-      "lastBlock": 26566055,
-      "scannedAt": "2026-12-05T19:26:07.038Z",
+      "lastBlock": 26567749,
+      "scannedAt": "2026-12-06T01:07:15.115Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x284cb3e42c0b6df91d8ce67651be5c80b4b2ec4696677bed65caded9d9e389a6",
+          "block": 26567421,
+          "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        },
+        {
+          "tx": "0x6a9db7f9c4c731ef524e7bc6ff34a4c24904e932268421ac0019a33af7708b64",
+          "block": 26567451,
+          "error": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:"
+        }
+      ]
     },
     "8453": {
-      "lastBlock": 66541958,
-      "scannedAt": "2026-12-05T19:26:23.642Z",
+      "lastBlock": 66644297,
+      "scannedAt": "2026-12-06T01:07:21.892Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 530543349,
-      "scannedAt": "2026-12-05T19:27:48.814Z",
+      "lastBlock": 530621285,
+      "scannedAt": "2026-12-06T01:08:31.164Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -26,34 +37,46 @@
     }
   },
   "lastRun": {
-    "at": "2026-12-05T19:25:38.233Z",
-    "ethUsd": 1314.08,
+    "at": "2026-12-06T01:05:04.768Z",
+    "ethUsd": 1333.31,
     "chains": {
       "1": {
+        "lastError": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:",
         "name": "ethereum",
-        "from": 26565155,
-        "to": 26566055,
+        "from": 26566849,
+        "to": 26567749,
         "blocks": 901,
-        "skipped": 1632,
-        "largeTransfers": 2171,
-        "recurringSenders": 224,
-        "rejectedCandidates": 12,
-        "drains": 2,
+        "skipped": 794,
+        "largeTransfers": 1347,
+        "recurringSenders": 159,
+        "rejectedCandidates": 11,
+        "drains": 1,
         "logCoverageComplete": true,
-        "evidenceComplete": true,
+        "evidenceComplete": false,
         "failedRanges": [],
-        "confirmationErrors": []
+        "confirmationErrors": [
+          {
+            "tx": "0x284cb3e42c0b6df91d8ce67651be5c80b4b2ec4696677bed65caded9d9e389a6",
+            "block": 26567421,
+            "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+          },
+          {
+            "tx": "0x6a9db7f9c4c731ef524e7bc6ff34a4c24904e932268421ac0019a33af7708b64",
+            "block": 26567451,
+            "error": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:"
+          }
+        ]
       },
       "8453": {
         "name": "base",
-        "from": 66536558,
-        "to": 66541958,
+        "from": 66638897,
+        "to": 66644297,
         "blocks": 5401,
-        "skipped": 146891,
-        "largeTransfers": 17,
-        "recurringSenders": 4,
-        "rejectedCandidates": 3,
-        "drains": 1,
+        "skipped": 96939,
+        "largeTransfers": 142,
+        "recurringSenders": 10,
+        "rejectedCandidates": 8,
+        "drains": 0,
         "logCoverageComplete": true,
         "evidenceComplete": true,
         "failedRanges": [],
@@ -61,12 +84,12 @@
       },
       "42161": {
         "name": "arbitrum",
-        "from": 530500149,
-        "to": 530543349,
+        "from": 530578085,
+        "to": 530621285,
         "blocks": 43201,
-        "skipped": 78813,
-        "largeTransfers": 160,
-        "recurringSenders": 26,
+        "skipped": 34736,
+        "largeTransfers": 73,
+        "recurringSenders": 12,
         "rejectedCandidates": 14,
         "drains": 0,
         "logCoverageComplete": true,
@@ -77,21 +100,9 @@
     },
     "opened": [
       {
-        "id": "live-1-b9cb32f1d8",
+        "id": "live-1-037bc04847",
         "decision": "MONITOR",
-        "usd": 47829530,
-        "protocol": null
-      },
-      {
-        "id": "live-1-ad19655c62",
-        "decision": "MONITOR",
-        "usd": 23477150,
-        "protocol": null
-      },
-      {
-        "id": "live-8453-a62f85a586",
-        "decision": "MONITOR",
-        "usd": 382100,
+        "usd": 10000000,
         "protocol": null
       }
     ]
