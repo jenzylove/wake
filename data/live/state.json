@@ -1,108 +1,110 @@
 {
   "chains": {
     "1": {
-      "lastBlock": 26567749,
-      "scannedAt": "2026-12-06T01:07:15.115Z",
+      "lastBlock": 26570139,
+      "scannedAt": "2026-12-06T09:04:41.290Z",
       "logCoverageComplete": true,
-      "evidenceComplete": false,
+      "evidenceComplete": true,
       "failedRanges": [],
-      "confirmationErrors": [
-        {
-          "tx": "0x284cb3e42c0b6df91d8ce67651be5c80b4b2ec4696677bed65caded9d9e389a6",
-          "block": 26567421,
-          "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-        },
-        {
-          "tx": "0x6a9db7f9c4c731ef524e7bc6ff34a4c24904e932268421ac0019a33af7708b64",
-          "block": 26567451,
-          "error": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:"
-        }
-      ]
+      "confirmationErrors": []
     },
     "8453": {
-      "lastBlock": 66644297,
-      "scannedAt": "2026-12-06T01:07:21.892Z",
+      "lastBlock": 66787529,
+      "scannedAt": "2026-12-06T09:04:55.244Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 530621285,
-      "scannedAt": "2026-12-06T01:08:31.164Z",
+      "lastBlock": 530731026,
+      "scannedAt": "2026-12-06T09:06:17.478Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x9ccfd9d459eed86baca2bd1a3940d20d59f0bcf8fab7e20d88270afe5080026b",
+          "block": 530722191,
+          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+        }
+      ]
     }
   },
   "lastRun": {
-    "at": "2026-12-06T01:05:04.768Z",
-    "ethUsd": 1333.31,
+    "at": "2026-12-06T09:04:16.314Z",
+    "ethUsd": 1389.28,
     "chains": {
       "1": {
-        "lastError": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:",
         "name": "ethereum",
-        "from": 26566849,
-        "to": 26567749,
+        "from": 26569239,
+        "to": 26570139,
         "blocks": 901,
-        "skipped": 794,
-        "largeTransfers": 1347,
-        "recurringSenders": 159,
-        "rejectedCandidates": 11,
+        "skipped": 1490,
+        "largeTransfers": 1028,
+        "recurringSenders": 124,
+        "rejectedCandidates": 13,
         "drains": 1,
         "logCoverageComplete": true,
-        "evidenceComplete": false,
+        "evidenceComplete": true,
         "failedRanges": [],
-        "confirmationErrors": [
-          {
-            "tx": "0x284cb3e42c0b6df91d8ce67651be5c80b4b2ec4696677bed65caded9d9e389a6",
-            "block": 26567421,
-            "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
-          },
-          {
-            "tx": "0x6a9db7f9c4c731ef524e7bc6ff34a4c24904e932268421ac0019a33af7708b64",
-            "block": 26567451,
-            "error": "eth_call: Rate limit exceeded on Nodies public endpoints. For higher limits, create a free account at https://nodies.app and use a private endpoint. Enterprise:"
-          }
-        ]
+        "confirmationErrors": []
       },
       "8453": {
         "name": "base",
-        "from": 66638897,
-        "to": 66644297,
+        "from": 66782129,
+        "to": 66787529,
         "blocks": 5401,
-        "skipped": 96939,
-        "largeTransfers": 142,
-        "recurringSenders": 10,
-        "rejectedCandidates": 8,
-        "drains": 0,
+        "skipped": 137832,
+        "largeTransfers": 184,
+        "recurringSenders": 11,
+        "rejectedCandidates": 10,
+        "drains": 1,
         "logCoverageComplete": true,
         "evidenceComplete": true,
         "failedRanges": [],
         "confirmationErrors": []
       },
       "42161": {
+        "lastError": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
         "name": "arbitrum",
-        "from": 530578085,
-        "to": 530621285,
+        "from": 530687826,
+        "to": 530731026,
         "blocks": 43201,
-        "skipped": 34736,
-        "largeTransfers": 73,
-        "recurringSenders": 12,
-        "rejectedCandidates": 14,
-        "drains": 0,
+        "skipped": 66541,
+        "largeTransfers": 72,
+        "recurringSenders": 13,
+        "rejectedCandidates": 12,
+        "drains": 1,
         "logCoverageComplete": true,
-        "evidenceComplete": true,
+        "evidenceComplete": false,
         "failedRanges": [],
-        "confirmationErrors": []
+        "confirmationErrors": [
+          {
+            "tx": "0x9ccfd9d459eed86baca2bd1a3940d20d59f0bcf8fab7e20d88270afe5080026b",
+            "block": 530722191,
+            "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+          }
+        ]
       }
     },
     "opened": [
       {
-        "id": "live-1-037bc04847",
+        "id": "live-1-c13cd51e4b",
         "decision": "MONITOR",
-        "usd": 10000000,
+        "usd": 7738278,
+        "protocol": null
+      },
+      {
+        "id": "live-8453-4ee403a1a3",
+        "decision": "MONITOR",
+        "usd": 600800,
+        "protocol": null
+      },
+      {
+        "id": "live-42161-3f234b74c6",
+        "decision": "MONITOR",
+        "usd": 729867,
         "protocol": null
       }
     ]
