@@ -1,32 +1,39 @@
 {
-  "updatedAt": "2026-12-06T18:04:59.179Z",
+  "updatedAt": "2026-12-07T00:31:43.517Z",
   "minUsd": 250000,
   "chains": {
     "1": {
+      "lastError": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON",
       "name": "ethereum",
-      "from": 26571923,
-      "to": 26572823,
+      "from": 26573848,
+      "to": 26574748,
       "blocks": 901,
-      "skipped": 1784,
-      "largeTransfers": 1497,
-      "recurringSenders": 176,
-      "rejectedCandidates": 12,
-      "drains": 2,
+      "skipped": 1025,
+      "largeTransfers": 1073,
+      "recurringSenders": 131,
+      "rejectedCandidates": 13,
+      "drains": 0,
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x7dde9b92db14740a9831cd8f7cac111459adfaf49d723cfce626f488d5208748",
+          "block": 26574229,
+          "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        }
+      ]
     },
     "8453": {
       "name": "base",
-      "from": 66943739,
-      "to": 66949139,
+      "from": 67059819,
+      "to": 67065219,
       "blocks": 5401,
-      "skipped": 156210,
-      "largeTransfers": 116,
-      "recurringSenders": 14,
-      "rejectedCandidates": 7,
-      "drains": 1,
+      "skipped": 110680,
+      "largeTransfers": 79,
+      "recurringSenders": 8,
+      "rejectedCandidates": 6,
+      "drains": 0,
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
@@ -35,21 +42,31 @@
     "42161": {
       "lastError": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode",
       "name": "arbitrum",
-      "from": 530814668,
-      "to": 530857868,
+      "from": 530896898,
+      "to": 530940098,
       "blocks": 43201,
-      "skipped": 83642,
-      "largeTransfers": 92,
-      "recurringSenders": 16,
-      "rejectedCandidates": 13,
+      "skipped": 39030,
+      "largeTransfers": 74,
+      "recurringSenders": 8,
+      "rejectedCandidates": 11,
       "drains": 0,
       "logCoverageComplete": true,
       "evidenceComplete": false,
       "failedRanges": [],
       "confirmationErrors": [
         {
-          "tx": "0xec4d1b56030ec07e548a2f101ec3dd49a89dd2a7cee69b76c2733d99b9cd836e",
-          "block": 530836646,
+          "tx": "0x3438e3e553d2563d4c72965114769892ba40a54138072c0a420c7df72bd431e5",
+          "block": 530929263,
+          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+        },
+        {
+          "tx": "0xdf3f0aac747ba519cae2018e75c26dcab6ad9c299e26b8b66fe9d4620374fbd3",
+          "block": 530910470,
+          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+        },
+        {
+          "tx": "0x11ead7b775f4a41082122b9afb99432dde965b570e6e833dedcc309c09387ee5",
+          "block": 530922710,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         }
       ]
@@ -57,31 +74,47 @@
   },
   "scanned": {
     "1": {
-      "lastBlock": 26572823,
-      "scannedAt": "2026-12-06T18:03:23.287Z",
+      "lastBlock": 26574748,
+      "scannedAt": "2026-12-07T00:30:19.437Z",
       "logCoverageComplete": true,
-      "evidenceComplete": true,
+      "evidenceComplete": false,
       "failedRanges": [],
-      "confirmationErrors": []
+      "confirmationErrors": [
+        {
+          "tx": "0x7dde9b92db14740a9831cd8f7cac111459adfaf49d723cfce626f488d5208748",
+          "block": 26574229,
+          "error": "eth_call: Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+        }
+      ]
     },
     "8453": {
-      "lastBlock": 66949139,
-      "scannedAt": "2026-12-06T18:03:44.193Z",
+      "lastBlock": 67065219,
+      "scannedAt": "2026-12-07T00:30:25.168Z",
       "logCoverageComplete": true,
       "evidenceComplete": true,
       "failedRanges": [],
       "confirmationErrors": []
     },
     "42161": {
-      "lastBlock": 530857868,
-      "scannedAt": "2026-12-06T18:04:54.706Z",
+      "lastBlock": 530940098,
+      "scannedAt": "2026-12-07T00:31:39.924Z",
       "logCoverageComplete": true,
       "evidenceComplete": false,
       "failedRanges": [],
       "confirmationErrors": [
         {
-          "tx": "0xec4d1b56030ec07e548a2f101ec3dd49a89dd2a7cee69b76c2733d99b9cd836e",
-          "block": 530836646,
+          "tx": "0x3438e3e553d2563d4c72965114769892ba40a54138072c0a420c7df72bd431e5",
+          "block": 530929263,
+          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+        },
+        {
+          "tx": "0xdf3f0aac747ba519cae2018e75c26dcab6ad9c299e26b8b66fe9d4620374fbd3",
+          "block": 530910470,
+          "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
+        },
+        {
+          "tx": "0x11ead7b775f4a41082122b9afb99432dde965b570e6e833dedcc309c09387ee5",
+          "block": 530922710,
           "error": "eth_call: Archive requests require a personal token. Get one at: https://www.allnodes.com/publicnode"
         }
       ]
@@ -3225,11 +3258,11 @@
     }
   ],
   "supply": {
-    "at": "2026-12-06T18:04:59.163Z",
-    "from": 26571933,
-    "to": 26572833,
+    "at": "2026-12-07T00:31:43.495Z",
+    "from": 26573867,
+    "to": 26574767,
     "blocks": 901,
-    "transfers": 65,
+    "transfers": 30,
     "hubs": 8,
     "inferredHubs": 0,
     "deposits": 0,
