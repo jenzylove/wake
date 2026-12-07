@@ -1,9 +1,9 @@
 {
   "metrics": {
-    "updatedAt": "2026-12-07T00:31:43.579Z",
+    "updatedAt": "2026-12-07T02:29:56.766Z",
     "mode": "bitget-demo",
     "executorOk": true,
-    "incidentsEvaluated": 856,
+    "incidentsEvaluated": 857,
     "eligibleNow": 0,
     "open": 0,
     "closedTrades": 3,
@@ -35,14 +35,14 @@
     "openBySource": {},
     "bySource": {
       "captured": 6,
-      "discovered": 73,
+      "discovered": 74,
       "live": 600,
       "blind": 177
     }
   },
   "exchange": {
     "account": {
-      "equity": 9989.79640094,
+      "equity": 9988.85840094,
       "available": 9981.24030094,
       "marginCoin": "USDT"
     },
@@ -52,13 +52,13 @@
         "side": "SHORT",
         "size": 0.14,
         "entryPrice": 678.835,
-        "markPrice": 617.72,
-        "unrealizedPnlUsd": 8.5561,
+        "markPrice": 624.42,
+        "unrealizedPnlUsd": 7.6181,
         "marginMode": "crossed",
         "leverage": 2
       }
     ],
-    "at": "2026-12-07T00:31:43.579Z"
+    "at": "2026-12-07T02:29:56.766Z"
   },
   "open": [],
   "closed": [
@@ -148,6 +148,46 @@
     }
   ],
   "recentLog": [
+    {
+      "event": "TICK",
+      "mode": "bitget-demo",
+      "evaluated": 857,
+      "eligible": 0,
+      "open": 0,
+      "closedTrades": 3,
+      "realizedPnlUsd": -2.0631,
+      "at": "2026-12-07T02:29:56.766Z",
+      "prevHash": "5fb8f5e611565ee2952cd50cf2c94b3605d854072e21ad8e810a521e48a615ea",
+      "hash": "58dddcd34dd21b58199fc89899eadfb137860e546d8c37a98b036c4551d88224"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "disc-lighter-perps-2026-11-16",
+      "source": "discovered",
+      "decision": "NO_TRADE",
+      "eligible": false,
+      "reasons": [
+        "decision is NO_TRADE",
+        "risk gate held"
+      ],
+      "at": "2026-12-07T02:29:56.766Z",
+      "prevHash": "ec3579cf677e6efd78e9b72ac726d9dd6d5f8f5d42982e85cd387b6819b2c43c",
+      "hash": "5fb8f5e611565ee2952cd50cf2c94b3605d854072e21ad8e810a521e48a615ea"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "disc-dory-2026-12-06",
+      "source": "discovered",
+      "decision": "MONITOR",
+      "eligible": false,
+      "reasons": [
+        "decision is MONITOR",
+        "risk gate held"
+      ],
+      "at": "2026-12-07T02:29:56.766Z",
+      "prevHash": "19ac6bc757f6bedbd713df1483e6d9a2cb47a823e473ca90987eba7a539d5f85",
+      "hash": "ec3579cf677e6efd78e9b72ac726d9dd6d5f8f5d42982e85cd387b6819b2c43c"
+    },
     {
       "event": "TICK",
       "mode": "bitget-demo",
@@ -973,51 +1013,7 @@
       "at": "2026-12-02T17:43:43.788Z",
       "prevHash": "4eaca79fa7c68feeff2a7656989bd71266be120581ee562ebe50e0f891598bed",
       "hash": "44499ec9696584471e8376479535eb449e163973263241811c07e560956ef44c"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "live-8453-a396712487",
-      "source": "live",
-      "decision": "MONITOR",
-      "eligible": false,
-      "reasons": [
-        "decision is MONITOR",
-        "risk gate held",
-        "no computed position size",
-        "no Bitget instrument",
-        "no side"
-      ],
-      "at": "2026-12-02T17:43:43.788Z",
-      "prevHash": "f0bb8e75c194135acdf6bf47b8a17066099be804c54dd058066110f24c240f98",
-      "hash": "4eaca79fa7c68feeff2a7656989bd71266be120581ee562ebe50e0f891598bed"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "live-1-s7477ddacb5",
-      "source": "live",
-      "decision": "NO_TRADE",
-      "eligible": false,
-      "reasons": [
-        "decision is NO_TRADE",
-        "risk gate held",
-        "no computed position size"
-      ],
-      "at": "2026-12-02T17:43:43.788Z",
-      "prevHash": "9a53af341fbf408d9c687e2816edaeec2364f643babc740cb0e67cfb5c4560b3",
-      "hash": "f0bb8e75c194135acdf6bf47b8a17066099be804c54dd058066110f24c240f98"
-    },
-    {
-      "event": "TICK",
-      "mode": "bitget-demo",
-      "evaluated": 823,
-      "eligible": 0,
-      "open": 0,
-      "closedTrades": 3,
-      "realizedPnlUsd": -2.0631,
-      "at": "2026-12-02T04:22:36.336Z",
-      "prevHash": "1344a5652c119705c0d30677b707cb83615f42b6e6f1d5f218f25e91fec8acc8",
-      "hash": "9a53af341fbf408d9c687e2816edaeec2364f643babc740cb0e67cfb5c4560b3"
     }
   ],
-  "logEntries": 1674
+  "logEntries": 1677
 }

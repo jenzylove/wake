@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-06T20:25:38.538Z",
+  "updatedAt": "2026-12-07T02:29:56.704Z",
   "incidents": [
+    {
+      "id": "disc-dory-2026-12-06",
+      "name": "Dory",
+      "day": "2026-12-06",
+      "amountUsd": 2314164,
+      "chains": [
+        "Arbitrum"
+      ],
+      "technique": "Unknown",
+      "classification": "Protocol Logic",
+      "protocol": null,
+      "exposures": [
+        {
+          "symbol": "ETHUSDT",
+          "kind": "CONTAGION",
+          "relation": "native token of Arbitrum",
+          "epistemic": "INFERRED"
+        }
+      ],
+      "instrument": "ETHUSDT",
+      "decision": "MONITOR",
+      "reason": "Discovered from the exploit feed. No on-chain receipt is captured yet, so causal confidence is unknown and the policy holds the incident at MONITOR.",
+      "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
+      "discoveredAt": "2026-12-07T02:29:52.854Z",
+      "hasReceipt": false,
+      "exposureQuantified": false,
+      "market": {
+        "hours": 51,
+        "quoteVolumeUsd": 4068600307.54,
+        "exploitDayMovePct": 7.671,
+        "hourlySigma": 0.01557,
+        "windowSigma": 0.076275
+      },
+      "microstructure": {
+        "observedAt": "2026-12-07T02:29:52.853Z",
+        "mid": 1456.025,
+        "spreadBps": 0.069,
+        "bidDepthUsd1pct": 866139,
+        "askDepthUsd1pct": 455521,
+        "fundingRate": -0.000008,
+        "fundingIntervalHours": 8,
+        "openInterestContracts": 719116.100000003
+      },
+      "sizing": {
+        "notionalUsd": 3129.2779876065642,
+        "maxLossUsd": 500,
+        "stopPct": 0.15255,
+        "bindingConstraint": "risk budget"
+      },
+      "assessment": null,
+      "integrity": "f638de6dbf31d0843015a652317e2cae172eaaa3d96099ce83d995fd225763a5",
+      "sourceSha256": "5c80dd908f0265109da2c3b796f6a2cd3da7a1103d60efa74f880635e5e1dbcf",
+      "ai": null
+    },
     {
       "id": "disc-hydration-lending-2026-12-03",
       "name": "Hydration Lending",
@@ -77,14 +131,14 @@
         "windowSigma": 0.025841
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:35.528Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:53.408Z",
+        "mid": 1456.0949999999998,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 327804,
-        "askDepthUsd1pct": 266503,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 540461,
+        "askDepthUsd1pct": 405979,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 9084.597665143816,
@@ -117,7 +171,7 @@
           }
         ]
       },
-      "integrity": "9df54819a595441d8517ea79f5018077a96beeb457ccff78e02dcdcd3465cf5c",
+      "integrity": "c817113aabbc08bc1e6a59c3fc2055f77cbcf35d5b4b120fbb2a183994407308",
       "sourceSha256": "659477fa0bf1c19f75be3974232613010b481e7e4e42918e782c484702a51c85",
       "ai": null
     },
@@ -155,14 +209,14 @@
         "windowSigma": 0.021357
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:35.715Z",
-        "mid": 462.335,
+        "observedAt": "2026-12-07T02:29:53.882Z",
+        "mid": 462.155,
         "spreadBps": 0.216,
-        "bidDepthUsd1pct": 36574,
-        "askDepthUsd1pct": 89712,
-        "fundingRate": -0.000029,
+        "bidDepthUsd1pct": 153377,
+        "askDepthUsd1pct": 230339,
+        "fundingRate": -0.000025,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 86248.23000000014
+        "openInterestContracts": 86095.25000000013
       },
       "sizing": {
         "notionalUsd": 11054.09176553967,
@@ -195,7 +249,7 @@
           }
         ]
       },
-      "integrity": "531a6b4942fbe81252ce5eb5b1c5c7f4916d683f05d21ca23b32f4b1688674b4",
+      "integrity": "6e75b03aced3103e4d087ea359a03070b69bbf4276a235ba820d8c0adc28e281",
       "sourceSha256": "af6c9f1f4cb966b19265108acb34643d04cbfac00e6c7a324d97b5d64e17af73",
       "ai": null
     },
@@ -240,14 +294,14 @@
         "windowSigma": 0.028717
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:35.922Z",
-        "mid": 61.9555,
-        "spreadBps": 0.161,
-        "bidDepthUsd1pct": 154147,
-        "askDepthUsd1pct": 126179,
-        "fundingRate": -0.000106,
+        "observedAt": "2026-12-07T02:29:54.065Z",
+        "mid": 61.703500000000005,
+        "spreadBps": 0.162,
+        "bidDepthUsd1pct": 169923,
+        "askDepthUsd1pct": 104138,
+        "fundingRate": -0.000085,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 4074589.0000000186
+        "openInterestContracts": 4015229.800000025
       },
       "sizing": {
         "notionalUsd": 8271.109495401746,
@@ -280,7 +334,7 @@
           }
         ]
       },
-      "integrity": "c87b7a64c77ce9c3f1478c525a80ff7637fe8536be5860f06321da05f22e9a98",
+      "integrity": "155d28cac86edfad3a04953d6d99971599be81fd3b1516a562685fa0427bdee5",
       "sourceSha256": "ac7a76c5b6e3312c1a2da6b18a35866a0f0b015926062ad3953530a97bc9ef3e",
       "ai": null
     },
@@ -318,14 +372,14 @@
         "windowSigma": 0.052878
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:36.093Z",
-        "mid": 61.9555,
-        "spreadBps": 0.161,
-        "bidDepthUsd1pct": 116084,
-        "askDepthUsd1pct": 124766,
-        "fundingRate": -0.000106,
+        "observedAt": "2026-12-07T02:29:54.251Z",
+        "mid": 61.703500000000005,
+        "spreadBps": 0.162,
+        "bidDepthUsd1pct": 169991,
+        "askDepthUsd1pct": 104916,
+        "fundingRate": -0.000085,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 4074589.0000000186
+        "openInterestContracts": 4015229.800000025
       },
       "sizing": {
         "notionalUsd": 4556.979980067006,
@@ -358,7 +412,7 @@
           }
         ]
       },
-      "integrity": "8243a33e78141a98f1c12abbddfb9b429d76aa115ccc81c310fcbdf0828ec172",
+      "integrity": "16053a335226559518a5e303f5a63381b58221aa18894bdce1b1a8e74ec1cfc2",
       "sourceSha256": "495d0edb2103c0bfe43299f17a39d06ea74adea133e9a33af9bb44bda219d7d2",
       "ai": null
     },
@@ -403,14 +457,14 @@
         "windowSigma": 0.045023
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:36.267Z",
-        "mid": 462.335,
+        "observedAt": "2026-12-07T02:29:54.455Z",
+        "mid": 462.165,
         "spreadBps": 0.216,
-        "bidDepthUsd1pct": 36953,
-        "askDepthUsd1pct": 93298,
-        "fundingRate": -0.000029,
+        "bidDepthUsd1pct": 154427,
+        "askDepthUsd1pct": 232724,
+        "fundingRate": -0.000025,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 86248.23000000014
+        "openInterestContracts": 86095.25000000013
       },
       "sizing": {
         "notionalUsd": 5390.421284253674,
@@ -443,7 +497,7 @@
           }
         ]
       },
-      "integrity": "674b22c92df0d701154adb1c935014b0ad11aba3407d4ffa010aadd424f8f62a",
+      "integrity": "a2756dc1a4c8a8961d76c51b46ad3d3d815929b760bcd7f54cf5e9acf33554c3",
       "sourceSha256": "7a22bd2537ee562ca5f6ca9f581068866ccb00ee6346990c655f4b399262f63c",
       "ai": null
     },
@@ -481,14 +535,14 @@
         "windowSigma": 0.054111
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:36.458Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:55.187Z",
+        "mid": 1456.495,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 340638,
-        "askDepthUsd1pct": 216740,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 389371,
+        "askDepthUsd1pct": 353287,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 4458.596297185197,
@@ -521,7 +575,7 @@
           }
         ]
       },
-      "integrity": "3269cc9ec85689af0c594e33f8ee30d0ff6a4ca248c1019c52ea7b9d76ba52ab",
+      "integrity": "50ed358dc6b3ff9f2c7faf0c9467493313c941af7ffdd56b8dca21119a9181c5",
       "sourceSha256": "2c3c1d8f14e1fb882f2b3eb80350adcf61720b6fa34b2067c93adbfd16ece6f1",
       "ai": null
     },
@@ -579,14 +633,14 @@
         "windowSigma": 0.228527
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:36.803Z",
-        "mid": 0.1642,
-        "spreadBps": 12.18,
-        "bidDepthUsd1pct": 19957,
-        "askDepthUsd1pct": 8899,
-        "fundingRate": -0.000167,
+        "observedAt": "2026-12-07T02:29:54.627Z",
+        "mid": 0.16620000000000001,
+        "spreadBps": 12.034,
+        "bidDepthUsd1pct": 6442,
+        "askDepthUsd1pct": 13223,
+        "fundingRate": 0.000003,
         "fundingIntervalHours": 4,
-        "openInterestContracts": 2011380.1000000034
+        "openInterestContracts": 1951479.3000000028
       },
       "sizing": {
         "notionalUsd": 1067.3009257650235,
@@ -619,7 +673,7 @@
           }
         ]
       },
-      "integrity": "77891ea6b130d8fd65137915b0750ed2506f3d7827d796ea0da798f472d36224",
+      "integrity": "80a4a764f087ddae8b7411eb876a54781cef86d739249c9a8bf415b4ccec2ef3",
       "sourceSha256": "ae41ebd1066f6c191581c87a8e16974df06bc80bf1c6ec5b7c277ab0122d985e",
       "ai": null
     },
@@ -664,14 +718,14 @@
         "windowSigma": 0.063617
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:36.633Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:54.800Z",
+        "mid": 1456.495,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 340435,
-        "askDepthUsd1pct": 284104,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 410909,
+        "askDepthUsd1pct": 318429,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 3789.351579192,
@@ -704,7 +758,7 @@
           }
         ]
       },
-      "integrity": "00c88c1656bd0cd9f5b3aed8c6e6e68700459b857fa0ccee3957d84472d36c15",
+      "integrity": "9c23cba83c0a2c1410158c0042f42aa08fd62c291f08b88a4a53b3fbf458c98c",
       "sourceSha256": "ab3ef445fa7a16ed1f51d029e4edb9e4de59b38929b090bd3162b9b2aea1aa80",
       "ai": null
     },
@@ -742,14 +796,14 @@
         "windowSigma": 0.049644
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:36.990Z",
-        "mid": 62.3755,
-        "spreadBps": 0.802,
-        "bidDepthUsd1pct": 30871,
-        "askDepthUsd1pct": 52736,
-        "fundingRate": 0.000009,
+        "observedAt": "2026-12-07T02:29:55.404Z",
+        "mid": 62.3455,
+        "spreadBps": 0.16,
+        "bidDepthUsd1pct": 39997,
+        "askDepthUsd1pct": 33369,
+        "fundingRate": 0.000008,
         "fundingIntervalHours": 4,
-        "openInterestContracts": 2275748.5000000033
+        "openInterestContracts": 2276061.5800000033
       },
       "sizing": {
         "notionalUsd": 4737.419036175689,
@@ -782,7 +836,7 @@
           }
         ]
       },
-      "integrity": "2e1eb0a05f107b2a8bcf1e9ee9d22597f40c5ebaaee5d7275e6a62579925cf99",
+      "integrity": "32e91f1d7cfc88e36d3311c5aa3b4caf3c49f10e7d738dc16a83a04f7784631a",
       "sourceSha256": "34fddad5dba86f397faee0774cf3dd1a33a904bc50baaab1e661a0dd56785f0f",
       "ai": null
     },
@@ -828,14 +882,14 @@
         "windowSigma": 0.043288
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:37.158Z",
-        "mid": 5.7085,
-        "spreadBps": 1.752,
-        "bidDepthUsd1pct": 1253940,
-        "askDepthUsd1pct": 1006257,
-        "fundingRate": 0.000015,
+        "observedAt": "2026-12-07T02:29:55.784Z",
+        "mid": 5.7275,
+        "spreadBps": 1.746,
+        "bidDepthUsd1pct": 1165248,
+        "askDepthUsd1pct": 961507,
+        "fundingRate": 0.000053,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 2346699.900000001
+        "openInterestContracts": 2347571.7000000007
       },
       "sizing": {
         "notionalUsd": 5478.9939347480495,
@@ -868,7 +922,7 @@
           }
         ]
       },
-      "integrity": "0ca661a4c4da065e105ad37504d3f290ebde81ae81609a14e11cb007b50b2a5c",
+      "integrity": "4892ea0f25489b2a46f4add53c575905c176c7801f69cc925227ff19759d1171",
       "sourceSha256": "1c0fa9a84f3d006fa68d1b3ab67c2fcc25cd2e23e657171f03b152fd94fdc637",
       "ai": null
     },
@@ -917,14 +971,14 @@
         "windowSigma": 0.041581
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:37.341Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:55.613Z",
+        "mid": 1456.2849999999999,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 327712,
-        "askDepthUsd1pct": 249396,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 394152,
+        "askDepthUsd1pct": 1217096,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 5706.921663296755,
@@ -957,7 +1011,7 @@
           }
         ]
       },
-      "integrity": "4c3f22444dd25ca3ac047341bb5dd7ce1769e07aa434b962f88d1c7e98563ab9",
+      "integrity": "b30cf45760c82a1dc099e547a5c4b740f153159d0d0e8d2f98ff9c8db69ad791",
       "sourceSha256": "781c17829deaf5ed7a16084975bae4db59762c60d90942c37f3bd4157e180f06",
       "ai": null
     },
@@ -1002,14 +1056,14 @@
         "windowSigma": 0.029795
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:37.764Z",
-        "mid": 0.062130000000000005,
-        "spreadBps": 3.219,
-        "bidDepthUsd1pct": 225296,
-        "askDepthUsd1pct": 154741,
-        "fundingRate": -0.000035,
+        "observedAt": "2026-12-07T02:29:56.156Z",
+        "mid": 0.06222,
+        "spreadBps": 3.214,
+        "bidDepthUsd1pct": 168632,
+        "askDepthUsd1pct": 135338,
+        "fundingRate": -0.000023,
         "fundingIntervalHours": 4,
-        "openInterestContracts": 31139159
+        "openInterestContracts": 30867137
       },
       "sizing": {
         "notionalUsd": 3566.3062,
@@ -1042,7 +1096,7 @@
           }
         ]
       },
-      "integrity": "dfe90876a87378750add1c42163069c23e618abfecdba80e2ebbe129c59ebed9",
+      "integrity": "a6bca44ca6f07244bca024a1f5e4c13a38f8b17d68a2b446613bc3b9b5006872",
       "sourceSha256": "7b4e478323e409f19da23baea56368712499cce8a9c18e57d01b48f87b708377",
       "ai": null
     },
@@ -1114,14 +1168,14 @@
         "windowSigma": 0.030844
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:37.588Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:56.332Z",
+        "mid": 1456.395,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 327712,
-        "askDepthUsd1pct": 249396,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 374488,
+        "askDepthUsd1pct": 907990,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 7660.036660783171,
@@ -1154,7 +1208,7 @@
           }
         ]
       },
-      "integrity": "fa15e8f2d65cc637cdab4d77bf5356c7b94d111e7461c05e039b61fc448e1be2",
+      "integrity": "93f0d98ff7666c85be8eb08334e3396d1f61c1086d7d7b75b87bada88c7f8171",
       "sourceSha256": "7dddeb89bbfedfd4d221e0471fd73d5c256401644e74f3b6f58e5887a79c1be7",
       "ai": null
     },
@@ -1192,14 +1246,14 @@
         "windowSigma": 0.030844
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:37.953Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:55.962Z",
+        "mid": 1456.395,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 319864,
-        "askDepthUsd1pct": 238486,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 455005,
+        "askDepthUsd1pct": 774535,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 7660.036660783171,
@@ -1232,7 +1286,7 @@
           }
         ]
       },
-      "integrity": "41a71702855a663654b0f30c84ba117e3466a2299c7effe506c4cb9489d83b1f",
+      "integrity": "c791b2c81c6b484cf10a9f548c42b7156412d5e2fa0c33fa5e18c4d1a46abcc3",
       "sourceSha256": "a33b225ddc053702328b4e09cf1703b5e763d66bb196aa3484b3f06f5db4b9fa",
       "ai": null
     },
@@ -1277,14 +1331,14 @@
         "windowSigma": 0.032652
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:38.135Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:56.689Z",
+        "mid": 1456.395,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 319863,
-        "askDepthUsd1pct": 250354,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 374488,
+        "askDepthUsd1pct": 925366,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 7237.14146757273,
@@ -1317,7 +1371,7 @@
           }
         ]
       },
-      "integrity": "fd0f727a653703274b2106f94e9fa928dff5c8afc0df1ff541098876fdfe90c6",
+      "integrity": "f450901fa3c603a66c46b8ae3082b7a62b5c8d80be691b7c55a2699e1e44945d",
       "sourceSha256": "8b79bf8c54112bdaad2a2748c3e294ecf043ed7ea969b114afe7683cc8ed11ad",
       "ai": null
     },
@@ -1355,14 +1409,14 @@
         "windowSigma": 0.035305
       },
       "microstructure": {
-        "observedAt": "2026-12-06T20:25:38.313Z",
-        "mid": 1450.755,
+        "observedAt": "2026-12-07T02:29:56.510Z",
+        "mid": 1456.395,
         "spreadBps": 0.069,
-        "bidDepthUsd1pct": 319863,
-        "askDepthUsd1pct": 250354,
-        "fundingRate": -0.000082,
+        "bidDepthUsd1pct": 455005,
+        "askDepthUsd1pct": 774535,
+        "fundingRate": -0.000008,
         "fundingIntervalHours": 8,
-        "openInterestContracts": 719061.5100000028
+        "openInterestContracts": 719116.100000003
       },
       "sizing": {
         "notionalUsd": 6696.067990829009,
@@ -1395,7 +1449,7 @@
           }
         ]
       },
-      "integrity": "14c20a4d7c17819acbdfc69d29748de618dd5978c27e28a15db5d71537b22415",
+      "integrity": "769405cb8140eeddf34b3c58699d8edb3ad85bcb1f4e69dc56b2b41751a52505",
       "sourceSha256": "dcaadfbe2270960419c3902e345059d1e9b5b7ffb5512c1f989927d8cdadf1f3",
       "ai": null
     },
@@ -1487,8 +1541,8 @@
         }
       ],
       "instrument": "LITUSDT",
-      "decision": "MONITOR",
-      "reason": "Discovered from the exploit feed. No on-chain receipt is captured yet, so causal confidence is unknown and the policy holds the incident at MONITOR.",
+      "decision": "NO_TRADE",
+      "reason": "No on-chain receipt within 21 days of the exploit. The information gap WAKE trades has closed, so the incident is retired.",
       "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
       "discoveredAt": "2026-11-16T20:25:06.702Z",
       "hasReceipt": false,
@@ -1541,7 +1595,7 @@
           }
         ]
       },
-      "integrity": "22719c39844f31aba9eebaed143bfa44534f09bb7caa7253fc076d6cbc14d3a1",
+      "integrity": "1a79819ea34356aa4199980529e20c704cbd0247432faf1b0c902c20ade04959",
       "sourceSha256": "6410335d8a493b6b23df38ebc8a8e6b84999634e31a19ff99f7d32b0fd59f4ff",
       "ai": null
     },
