@@ -1,0 +1,121 @@
+{
+  "schema": "wake.live.incident.v1",
+  "eventClass": "SUPPLY_TO_EXCHANGE",
+  "id": "live-1-sbdf3a79999",
+  "provenance": "REAL_CAPTURE",
+  "numbersProvenance": "COMPUTED",
+  "detectedAt": "2026-12-07T23:07:30.686Z",
+  "chain": {
+    "id": "1",
+    "name": "ethereum"
+  },
+  "detection": {
+    "tx": "0xbdf3a799990468307a102746e72b11f96c79779ce822bbac906a14753ac31153",
+    "txs": [
+      "0xbdf3a799990468307a102746e72b11f96c79779ce822bbac906a14753ac31153"
+    ],
+    "fundingTx": null,
+    "block": 26581343,
+    "contract": "0xd312d0403a2196d95bc4eb5beac60703a93b1944",
+    "recipient": "0xa9d1e08c7793af67e9d92fe308d5697fb81d3e43",
+    "exchange": "Coinbase",
+    "hubSource": "public label",
+    "asset": "LINK",
+    "amount": 168578.07331160235,
+    "approxUsd": 1257424,
+    "balanceRemovedShare": 1
+  },
+  "depositor": {
+    "address": "0xd312d0403a2196d95bc4eb5beac60703a93b1944",
+    "isContract": false,
+    "transactionCount": 95,
+    "balanceBefore": 168578.07331160235,
+    "shareOfBalanceSent": 1,
+    "shareOfSupply": 0.000169,
+    "viaDepositAddress": null
+  },
+  "instrument": "LINKUSDT",
+  "market": {
+    "movePct": -0.08,
+    "roundTripCostPct": 0.1334,
+    "book": {
+      "bid": 7.461,
+      "ask": 7.462
+    },
+    "dailySigma": 0.059647,
+    "dailyVolumeUsd": 217787728,
+    "bitgetVolume24hUsd": 5311088
+  },
+  "sizing": {
+    "computable": true,
+    "notionalUsd": 4001.6540796061445,
+    "maxLossUsd": 500,
+    "stopPct": 0.11929395014985866,
+    "costPct": 0.005654381228452667,
+    "spreadPct": 0.004454381228452668,
+    "bindingConstraint": "risk budget",
+    "inputs": [
+      {
+        "label": "Window volatility",
+        "value": 0.05964697507492933,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Window traded value (USD)",
+        "value": 5311088.049000001,
+        "provenance": "OBSERVED"
+      },
+      {
+        "label": "Spread (Corwin-Schultz on 1m candles)",
+        "value": 0.004454381228452668,
+        "provenance": "ESTIMATED"
+      },
+      {
+        "label": "Equity",
+        "value": 100000,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Risk fraction",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Stop, in window sigmas",
+        "value": 2,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Participation cap",
+        "value": 0.005,
+        "provenance": "ASSUMED"
+      },
+      {
+        "label": "Taker fee",
+        "value": 0.0006,
+        "provenance": "OBSERVED"
+      }
+    ]
+  },
+  "modeledDeltaPct": 0.453,
+  "marketDeltaPct": 0.08,
+  "minEdgePct": 0.4,
+  "decision": "NO_TRADE",
+  "aiDecision": null,
+  "aiDecisionError": null,
+  "refusals": [
+    "edge 0.37% is below the 0.4% bar"
+  ],
+  "proposed": null,
+  "agent": {
+    "decision": "NO_TRADE",
+    "gatePassed": false,
+    "decidedBy": "code (Claude not consulted: no trade was possible)",
+    "refusals": [
+      "edge 0.37% is below the 0.4% bar"
+    ],
+    "instrument": "LINKUSDT",
+    "side": "SHORT"
+  },
+  "integrity": "b40453b19ef431495a3bf528399e6f60cd68d68e45eef3edafc8be28a8f8e4bc"
+}
