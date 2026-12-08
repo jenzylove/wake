@@ -1,0 +1,41 @@
+{
+  "schema": "wake.discovered.v1",
+  "id": "disc-bebop-2026-12-05",
+  "discoveredAt": "2026-12-08T02:57:01.262Z",
+  "source": {
+    "feed": "https://api.llama.fi/hacks",
+    "record": {
+      "date": 1796428800,
+      "name": "Bebop",
+      "classification": "Input Validation",
+      "technique": "Signature Verification Flaw",
+      "amount": 5300000,
+      "chain": null,
+      "bridgeHack": false,
+      "targetType": "DeFi Protocol",
+      "source": "",
+      "returnedFunds": null,
+      "defillamaId": null,
+      "language": "Solidity",
+      "description": "On December 5, 2026, an attacker exploited a flaw in Bebop's settlement contract signature-validation mechanism, enabling unauthorized transfers of approximately $5.3 million in assets belonging to two market makers. Bebop stated that ordinary user wallets and approvals were not exposed and that Bebop Options, RFQA, and bopAMM were unaffected. The team suspended all services within 20 minutes of the first report and coordinated with affected market makers and SEAL 911. Approximately $5.24 million of the stolen funds was subsequently frozen, although no completed recovery has been confirmed"
+    },
+    "sha256": "85bc0f54d69adfc5983de9035b0d07c6f7c04dd0a8752e433c18f8d623cb4c68"
+  },
+  "protocol": null,
+  "exposures": [],
+  "instrument": null,
+  "market": null,
+  "marketError": null,
+  "timeline": [],
+  "sizing": {
+    "computable": false,
+    "reason": "no market window"
+  },
+  "receipt": null,
+  "decision": "NO_TRADE",
+  "reason": "Discovered from the exploit feed, but no Bitget perpetual maps to the protocol or its chain, so there is nothing to trade.",
+  "nextStep": "Capture the exploit transaction receipt to escalate from MONITOR to a full causal investigation.",
+  "ai": null,
+  "aiError": "interpret route 502: anthropic 401: invalid x-api-key",
+  "integrity": "16cb13050d79d208fa74cdafffcfa9c6122035e45669f7bc972189f1c48319ac"
+}
