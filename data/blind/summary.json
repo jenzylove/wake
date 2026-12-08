@@ -1,17 +1,36 @@
 {
-  "updatedAt": "2026-12-07T20:12:29.789Z",
-  "runs": 123,
-  "detected": 89,
+  "updatedAt": "2026-12-08T19:03:32.672Z",
+  "runs": 124,
+  "detected": 90,
   "decoysDismissed": 36,
   "contagionFound": {
     "found": 30,
     "applicable": 42
   },
-  "tradeTargetCorrect": 89,
+  "tradeTargetCorrect": 90,
   "gateCleared": 5,
-  "falsePositives": 54,
+  "falsePositives": 55,
   "medianDetectionMs": 1833,
   "recent": [
+    {
+      "event": "BLIND_RUN",
+      "runId": "2026120819030423ea",
+      "commitment": "da725546a06031ea57a9defa460667b56bcfa4b087e88a1309d263a0d6491d29",
+      "commitmentHolds": true,
+      "exploitDetected": true,
+      "detectionLatencyMs": -62906,
+      "decoyDismissed": false,
+      "contagionFound": null,
+      "tradeTargetCorrect": true,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "decidedBy": "none",
+      "proposed": null,
+      "falsePositives": 1,
+      "at": "2026-12-08T19:03:32.670Z",
+      "prevHash": "c7ec66bd043aede03a13897f08c80a405b421c2a6ac0b2c0e73ccb465c34c19a",
+      "hash": "81f3c001cb278f4494e016c024408e7da212f1763369aed03ffe877e73ebd425"
+    },
     {
       "event": "BLIND_RUN",
       "runId": "20261207201203d709",
@@ -220,28 +239,63 @@
       "at": "2026-11-26T17:18:47.547Z",
       "prevHash": "4b87bbb7a6c9fb8915a22e25df8eb8b8db50d409df219534c7f8a8d0a6d266f5",
       "hash": "ceeef6f49a8c68cb6f730b5c6e9b7535ad20f1f67a6a4d485ffd5ddab68062a1"
-    },
+    }
+  ],
+  "incidents": [
     {
-      "event": "BLIND_RUN",
-      "runId": "20261125173720764e",
-      "commitment": "4c07b2bb10a8ab3f9eed865d5ec8868b9b08ea06d6744f2715ce5b61d23b5ec6",
-      "commitmentHolds": true,
-      "exploitDetected": true,
-      "detectionLatencyMs": -58198,
-      "decoyDismissed": false,
-      "contagionFound": null,
-      "tradeTargetCorrect": true,
+      "id": "blind-2026120819030423ea-9a676e78",
+      "runId": "2026120819030423ea",
+      "detectedAt": "2026-12-08T19:03:25.737Z",
+      "latencyMs": -61263,
+      "victim": "0x9a676e781a523b5d0c0e43731313a708cb607508",
+      "authorised": true,
       "decision": "MONITOR",
       "gatePassed": false,
       "decidedBy": "none",
       "proposed": null,
-      "falsePositives": 1,
-      "at": "2026-11-25T17:37:42.945Z",
-      "prevHash": "50cdebd46da915aea879751cb6a70435199694aaa0edc23116a598d3903112a5",
-      "hash": "4b87bbb7a6c9fb8915a22e25df8eb8b8db50d409df219534c7f8a8d0a6d266f5"
-    }
-  ],
-  "incidents": [
+      "refusals": [
+        "no model decision was available, so nothing trades"
+      ],
+      "aiDecision": null,
+      "confidence": 80,
+      "instrument": null,
+      "kind": null,
+      "side": null,
+      "sizing": null,
+      "lossUsd": 711519,
+      "target": "Iris Pool",
+      "modeledDeltaPct": 0.349,
+      "marketDeltaPct": 0,
+      "integrators": 0,
+      "ai": null
+    },
+    {
+      "id": "blind-2026120819030423ea-c6e7df5e",
+      "runId": "2026120819030423ea",
+      "detectedAt": "2026-12-08T19:03:21.366Z",
+      "latencyMs": -62906,
+      "victim": "0xc6e7df5e7b4f2a278906862b61205850344d4e7d",
+      "authorised": false,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "decidedBy": "none",
+      "proposed": null,
+      "refusals": [
+        "no model decision was available, so nothing trades"
+      ],
+      "aiDecision": null,
+      "confidence": 100,
+      "instrument": null,
+      "kind": null,
+      "side": null,
+      "sizing": null,
+      "lossUsd": 464205,
+      "target": "Mistral Yield",
+      "modeledDeltaPct": 0.446,
+      "marketDeltaPct": -0.005,
+      "integrators": 0,
+      "ai": null
+    },
     {
       "id": "blind-20261207201203d709-dc64a140",
       "runId": "20261207201203d709",
