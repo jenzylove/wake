@@ -1,9 +1,9 @@
 {
   "metrics": {
-    "updatedAt": "2026-12-13T18:10:42.935Z",
+    "updatedAt": "2026-12-13T22:15:19.812Z",
     "mode": "bitget-demo",
     "executorOk": true,
-    "incidentsEvaluated": 888,
+    "incidentsEvaluated": 890,
     "eligibleNow": 0,
     "open": 0,
     "closedTrades": 3,
@@ -37,12 +37,12 @@
       "captured": 6,
       "discovered": 79,
       "live": 614,
-      "blind": 189
+      "blind": 191
     }
   },
   "exchange": {
     "account": {
-      "equity": 9978.91983051,
+      "equity": 9978.93523051,
       "available": 9980.44233051,
       "marginCoin": "USDT"
     },
@@ -52,13 +52,13 @@
         "side": "SHORT",
         "size": 0.14,
         "entryPrice": 678.835,
-        "markPrice": 689.71,
-        "unrealizedPnlUsd": -1.5225,
+        "markPrice": 689.6,
+        "unrealizedPnlUsd": -1.5071,
         "marginMode": "crossed",
         "leverage": 2
       }
     ],
-    "at": "2026-12-13T18:10:42.935Z"
+    "at": "2026-12-13T22:15:19.812Z"
   },
   "open": [],
   "closed": [
@@ -148,6 +148,52 @@
     }
   ],
   "recentLog": [
+    {
+      "event": "TICK",
+      "mode": "bitget-demo",
+      "evaluated": 890,
+      "eligible": 0,
+      "open": 0,
+      "closedTrades": 3,
+      "realizedPnlUsd": -2.0631,
+      "at": "2026-12-13T22:15:19.812Z",
+      "prevHash": "ac7626da4ca4edc0d8bfb08dba8534854997432c48d292e4b761ea743c0da714",
+      "hash": "8f87c52a77cc9960a58b21ffd876cd5148c5be5b4f580c57b520caff0858c7c5"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "blind-2026121322145065f3-b7f8bc63",
+      "source": "blind",
+      "decision": "MONITOR",
+      "eligible": false,
+      "reasons": [
+        "decision is MONITOR",
+        "risk gate held",
+        "no computed position size",
+        "no Bitget instrument",
+        "no side"
+      ],
+      "at": "2026-12-13T22:15:19.812Z",
+      "prevHash": "5a883bcf1abb7a89cb83241265e2de26e2da79edc5421e4c33c18d4f69502fdd",
+      "hash": "ac7626da4ca4edc0d8bfb08dba8534854997432c48d292e4b761ea743c0da714"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "blind-2026121322145065f3-5fc8d326",
+      "source": "blind",
+      "decision": "MONITOR",
+      "eligible": false,
+      "reasons": [
+        "decision is MONITOR",
+        "risk gate held",
+        "no computed position size",
+        "no Bitget instrument",
+        "no side"
+      ],
+      "at": "2026-12-13T22:15:19.812Z",
+      "prevHash": "f8150ea9c18be45dc0d994d41412892c1edc1d4133ba39945bf3de4a5a5ae04c",
+      "hash": "5a883bcf1abb7a89cb83241265e2de26e2da79edc5421e4c33c18d4f69502fdd"
+    },
     {
       "event": "TICK",
       "mode": "bitget-demo",
@@ -954,52 +1000,7 @@
       "at": "2026-12-08T02:57:04.168Z",
       "prevHash": "3a4ea0a4b7041f85ebced2364828edfd88b502aeada3a18c675fb951f24990c4",
       "hash": "eca9304604062ed82daa443ebf499957cb0c0c45899bb864e872c5605809cfae"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "disc-superfluid-2026-11-26",
-      "source": "discovered",
-      "decision": "MONITOR",
-      "eligible": false,
-      "reasons": [
-        "decision is MONITOR",
-        "risk gate held"
-      ],
-      "at": "2026-12-08T02:57:04.168Z",
-      "prevHash": "948a4d0fea862b2527b4c463259e3e32bcbadc03376dfc5cbde9c599e199206d",
-      "hash": "3a4ea0a4b7041f85ebced2364828edfd88b502aeada3a18c675fb951f24990c4"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "disc-mstfinance-2026-12-07",
-      "source": "discovered",
-      "decision": "NO_TRADE",
-      "eligible": false,
-      "reasons": [
-        "decision is NO_TRADE",
-        "risk gate held",
-        "no computed position size",
-        "no Bitget instrument",
-        "no side"
-      ],
-      "at": "2026-12-08T02:57:04.168Z",
-      "prevHash": "bdd5861e911cb7308d1d6bb0ad41938fc522fccb42d2f5714b5a3292935c1843",
-      "hash": "948a4d0fea862b2527b4c463259e3e32bcbadc03376dfc5cbde9c599e199206d"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "disc-hegic-2026-12-06",
-      "source": "discovered",
-      "decision": "MONITOR",
-      "eligible": false,
-      "reasons": [
-        "decision is MONITOR",
-        "risk gate held"
-      ],
-      "at": "2026-12-08T02:57:04.168Z",
-      "prevHash": "7fc60679b370fafd1131ebde0743d594a3ccccc9cc58c87d98d90a53eacca5e7",
-      "hash": "bdd5861e911cb7308d1d6bb0ad41938fc522fccb42d2f5714b5a3292935c1843"
     }
   ],
-  "logEntries": 1749
+  "logEntries": 1752
 }

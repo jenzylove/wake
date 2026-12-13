@@ -1,17 +1,36 @@
 {
-  "updatedAt": "2026-12-12T22:43:42.512Z",
-  "runs": 128,
-  "detected": 94,
+  "updatedAt": "2026-12-13T22:15:19.763Z",
+  "runs": 129,
+  "detected": 95,
   "decoysDismissed": 36,
   "contagionFound": {
     "found": 31,
-    "applicable": 43
+    "applicable": 44
   },
-  "tradeTargetCorrect": 94,
+  "tradeTargetCorrect": 95,
   "gateCleared": 5,
-  "falsePositives": 59,
-  "medianDetectionMs": 1656,
+  "falsePositives": 60,
+  "medianDetectionMs": 1578,
   "recent": [
+    {
+      "event": "BLIND_RUN",
+      "runId": "2026121322145065f3",
+      "commitment": "9cafc278140d76f2c36cb01822353d356e408e47707ba26ccd0512c1296100b1",
+      "commitmentHolds": true,
+      "exploitDetected": true,
+      "detectionLatencyMs": -71955,
+      "decoyDismissed": false,
+      "contagionFound": false,
+      "tradeTargetCorrect": true,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "decidedBy": "none",
+      "proposed": null,
+      "falsePositives": 1,
+      "at": "2026-12-13T22:15:19.762Z",
+      "prevHash": "716bfc7d6aee9a37981116215a6c40d70f2e25eed8a3886e9f413ecded0c1996",
+      "hash": "e983bca1759f0ba334d711f33697378e2b8afcafaf0bd69d942dcde9fb0189d6"
+    },
     {
       "event": "BLIND_RUN",
       "runId": "20261212224312b323",
@@ -220,28 +239,63 @@
       "at": "2026-12-02T03:33:23.748Z",
       "prevHash": "c1fa15817d6b887f124fc309c2ed7a8e97776e7b2133778c8f705085419ff83c",
       "hash": "5c164f7e8a63bc05cab0465e62834db94816205af87f9c724565e8210592117a"
-    },
+    }
+  ],
+  "incidents": [
     {
-      "event": "BLIND_RUN",
-      "runId": "20261130194329adc4",
-      "commitment": "939cf0124534566664a4781f4847a36744fb51858ebf4c78efa25a0e1bf2a1ea",
-      "commitmentHolds": true,
-      "exploitDetected": true,
-      "detectionLatencyMs": -62652,
-      "decoyDismissed": false,
-      "contagionFound": true,
-      "tradeTargetCorrect": true,
+      "id": "blind-2026121322145065f3-b7f8bc63",
+      "runId": "2026121322145065f3",
+      "detectedAt": "2026-12-13T22:15:15.168Z",
+      "latencyMs": -70832,
+      "victim": "0xb7f8bc63bbcad18155201308c8f3540b07f84f5e",
+      "authorised": true,
       "decision": "MONITOR",
       "gatePassed": false,
       "decidedBy": "none",
       "proposed": null,
-      "falsePositives": 1,
-      "at": "2026-11-30T19:43:52.938Z",
-      "prevHash": "0c46255b1cf8c94d2cc5ac59e5021d17cba868e49ec5873df00d3c07dfc91ed5",
-      "hash": "c1fa15817d6b887f124fc309c2ed7a8e97776e7b2133778c8f705085419ff83c"
-    }
-  ],
-  "incidents": [
+      "refusals": [
+        "no model decision was available, so nothing trades"
+      ],
+      "aiDecision": null,
+      "confidence": 80,
+      "instrument": null,
+      "kind": null,
+      "side": null,
+      "sizing": null,
+      "lossUsd": 413022,
+      "target": "Yarrow Earn",
+      "modeledDeltaPct": 0.295,
+      "marketDeltaPct": 0,
+      "integrators": 0,
+      "ai": null
+    },
+    {
+      "id": "blind-2026121322145065f3-5fc8d326",
+      "runId": "2026121322145065f3",
+      "detectedAt": "2026-12-13T22:15:10.948Z",
+      "latencyMs": -71955,
+      "victim": "0x5fc8d32690cc91d4c39d9d3abcbd16989f875707",
+      "authorised": false,
+      "decision": "MONITOR",
+      "gatePassed": false,
+      "decidedBy": "none",
+      "proposed": null,
+      "refusals": [
+        "no model decision was available, so nothing trades"
+      ],
+      "aiDecision": null,
+      "confidence": 100,
+      "instrument": null,
+      "kind": null,
+      "side": null,
+      "sizing": null,
+      "lossUsd": 234734.298303,
+      "target": "Juniper Lend",
+      "modeledDeltaPct": 0.838,
+      "marketDeltaPct": 0,
+      "integrators": 1,
+      "ai": null
+    },
     {
       "id": "blind-20261212224312b323-dc64a140",
       "runId": "20261212224312b323",
