@@ -1,9 +1,9 @@
 {
   "metrics": {
-    "updatedAt": "2026-12-15T02:41:24.062Z",
+    "updatedAt": "2026-12-15T05:27:04.000Z",
     "mode": "bitget-demo",
     "executorOk": true,
-    "incidentsEvaluated": 893,
+    "incidentsEvaluated": 894,
     "eligibleNow": 0,
     "open": 0,
     "closedTrades": 3,
@@ -36,13 +36,13 @@
     "bySource": {
       "captured": 6,
       "discovered": 79,
-      "live": 615,
+      "live": 616,
       "blind": 193
     }
   },
   "exchange": {
     "account": {
-      "equity": 9982.65317813,
+      "equity": 9982.22897813,
       "available": 9980.25427813,
       "marginCoin": "USDT"
     },
@@ -52,13 +52,13 @@
         "side": "SHORT",
         "size": 0.14,
         "entryPrice": 678.835,
-        "markPrice": 661.7,
-        "unrealizedPnlUsd": 2.3989,
+        "markPrice": 664.73,
+        "unrealizedPnlUsd": 1.9747,
         "marginMode": "crossed",
         "leverage": 2
       }
     ],
-    "at": "2026-12-15T02:41:24.062Z"
+    "at": "2026-12-15T05:27:04.000Z"
   },
   "open": [],
   "closed": [
@@ -148,6 +148,35 @@
     }
   ],
   "recentLog": [
+    {
+      "event": "TICK",
+      "mode": "bitget-demo",
+      "evaluated": 894,
+      "eligible": 0,
+      "open": 0,
+      "closedTrades": 3,
+      "realizedPnlUsd": -2.0631,
+      "at": "2026-12-15T05:27:04.000Z",
+      "prevHash": "336a130c66a4cf2b9f9f25a3f05978ee2413a1445882117dbd469f5a435ed833",
+      "hash": "1e0025a9de40457690bd34e4f9075a68197857bba73546a5b8157dff9cf3494e"
+    },
+    {
+      "event": "EVALUATED",
+      "incidentId": "live-8453-ea23272b4e",
+      "source": "live",
+      "decision": "MONITOR",
+      "eligible": false,
+      "reasons": [
+        "decision is MONITOR",
+        "risk gate held",
+        "no computed position size",
+        "no Bitget instrument",
+        "no side"
+      ],
+      "at": "2026-12-15T05:27:04.000Z",
+      "prevHash": "187f15734be4e704840cfaa12b917488a9e24249882e2518d302bdb66b5b14d6",
+      "hash": "336a130c66a4cf2b9f9f25a3f05978ee2413a1445882117dbd469f5a435ed833"
+    },
     {
       "event": "TICK",
       "mode": "bitget-demo",
@@ -976,33 +1005,7 @@
       "at": "2026-12-09T00:43:56.998Z",
       "prevHash": "3187f29bf170d716d69c594f8ecc029b27e2d4938af88f4f9d5a4b0fcc0f5870",
       "hash": "100d62cd050f1e257aa59247208eb7d54295e8ba4dd153de05be55f5f8b1d5fc"
-    },
-    {
-      "event": "EVALUATED",
-      "incidentId": "disc-gonka-ai-2026-11-18",
-      "source": "discovered",
-      "decision": "NO_TRADE",
-      "eligible": false,
-      "reasons": [
-        "decision is NO_TRADE",
-        "risk gate held"
-      ],
-      "at": "2026-12-09T00:43:56.998Z",
-      "prevHash": "631039e6ea7d34003317c3f41d985736e23ece2cdee40cca8737f50502e6d94e",
-      "hash": "3187f29bf170d716d69c594f8ecc029b27e2d4938af88f4f9d5a4b0fcc0f5870"
-    },
-    {
-      "event": "TICK",
-      "mode": "bitget-demo",
-      "evaluated": 869,
-      "eligible": 0,
-      "open": 0,
-      "closedTrades": 3,
-      "realizedPnlUsd": -2.0631,
-      "at": "2026-12-08T20:42:44.622Z",
-      "prevHash": "2ea554be356abe11959a2f3fe2e06fea42e522768926043420d2169a48fb77ad",
-      "hash": "631039e6ea7d34003317c3f41d985736e23ece2cdee40cca8737f50502e6d94e"
     }
   ],
-  "logEntries": 1759
+  "logEntries": 1761
 }
